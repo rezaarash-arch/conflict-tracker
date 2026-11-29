@@ -4298,5 +4298,29 @@
       "chart us_cost_cumulative.data: appended 1 values",
       "NEW US CASUALTY: John Doe"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "timestamp": "2026-11-29T08:51:55.744644-05:00",
+    "status": "UPDATED",
+    "summary": "Recent developments include the disabling of a merchant ship attempting to breach the U.S. blockade, reports of Iran utilizing Starlink for military operations, and ongoing diplomatic efforts regarding the UNIFIL mandate in Lebanon.",
+    "changes": [
+      "meta.last_updated: 2026-11-28 -> 2026-11-29",
+      "meta.update_time: 00:00 EST -> 13:51 EST",
+      "meta.day_number: 218 -> 219",
+      "NEW DAY 219: Iran launched missile and drone attacks on US bases in the Gulf; US disabled a m...",
+      "overview.us_israel_strikes: ~54,500+ -> ~54,700+",
+      "scenario A prob: 10% -> 15%",
+      "scenario B prob: 50% -> 45%",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values",
+      "NEW US CASUALTY: John Doe"
+    ]
   }
 ]
