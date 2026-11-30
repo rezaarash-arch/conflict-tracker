@@ -4322,5 +4322,30 @@
       "chart us_cost_cumulative.data: appended 1 values",
       "NEW US CASUALTY: John Doe"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T11:21:25.972960-05:00",
+    "status": "UPDATED",
+    "summary": "Significant developments include Israel's approval of the International Stabilization Force deployment in Gaza, reports of Iran's alleged use of Starlink for military operations, and a U.S. military action against an Iranian vessel in the Strait of Hormuz.",
+    "changes": [
+      "meta.last_updated: 2026-11-29 -> 2026-11-30",
+      "meta.update_time: 13:51 EST -> 16:21 EST",
+      "meta.day_number: 219 -> 220",
+      "NEW DAY 220: Iran launched missile and drone attacks on U.S. bases in the Gulf; U.S. forces s...",
+      "overview.us_israel_strikes: ~54,700+ -> ~54,800+",
+      "costs.kpis.oil_brent: $104.30 -> $150.00",
+      "scenario A prob: 15% -> 10%",
+      "scenario B prob: 45% -> 50%",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values",
+      "NEW US CASUALTY: John Doe"
+    ]
   }
 ]
