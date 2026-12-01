@@ -4347,5 +4347,20 @@
       "chart us_cost_cumulative.data: appended 1 values",
       "NEW US CASUALTY: John Doe"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "timestamp": "2026-12-01T18:17:37.596958-05:00",
+    "status": "UPDATED",
+    "summary": "Significant developments include Israel's consideration of strikes on Iran, U.S. discouragement of such actions, and reports of Iran's alleged use of Starlink for military operations.",
+    "changes": [
+      "meta.last_updated: 2026-11-30 -> 2026-12-01",
+      "meta.update_time: 16:21 EST -> 23:17 EST",
+      "meta.day_number: 220 -> 221",
+      "NEW DAY 221: Israeli Prime Minister Netanyahu considered strikes on Iran but was discouraged ...",
+      "scenario A prob: 10% -> 15%",
+      "scenario B prob: 50% -> 45%",
+      "chart brent_oil.data: appended 1 values"
+    ]
   }
 ]

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-11-30",
-    "update_time": "16:21 EST",
-    "day_number": 220,
+    "last_updated": "2026-12-01",
+    "update_time": "23:17 EST",
+    "day_number": 221,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -4085,6 +4085,23 @@
         "events": "Iran launched missile and drone attacks on U.S. bases in the Gulf; U.S. forces sank an Iranian vessel laying sea mines in the Strait of Hormuz.",
         "events_fa": "ایران حملات موشکی و پهپادی به پایگاه‌های آمریکایی در خلیج فارس انجام داد؛ نیروهای آمریکایی یک کشتی ایرانی را که در حال مین‌گذاری در تنگه هرمز بود، غرق کردند.",
         "highlight": true
+      },
+      {
+        "day": 221,
+        "date": "1 Dec",
+        "date_fa": "۱ دسامبر",
+        "waves": "N/A",
+        "iran_dead": "N/A",
+        "isr_dead": "N/A",
+        "us_dead": "N/A",
+        "other": "N/A",
+        "other_fa": "N/A",
+        "iran_bms": "N/A",
+        "iran_drones": "N/A",
+        "targets": "N/A",
+        "events": "Israeli Prime Minister Netanyahu considered strikes on Iran but was discouraged by the U.S.; reports suggest Iran used Starlink for military operations.",
+        "events_fa": "نخست‌وزیر اسرائیل نتانیاهو حملاتی به ایران را در نظر داشت اما توسط ایالات متحده منصرف شد؛ گزارش‌ها حاکی از آن است که ایران از استارلینک برای عملیات نظامی استفاده کرده است.",
+        "highlight": false
       }
     ]
   },
@@ -6183,10 +6200,10 @@
         "id": "A",
         "title": "Attritional Stalemate → Negotiated Ceasefire",
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
-        "probability": 10,
+        "probability": 15,
         "color": "amber",
-        "description": "Ceasefire and diplomatic resolution",
-        "description_fa": "آتش‌بس و حل دیپلماتیک",
+        "description": "De-escalation leading to ceasefire",
+        "description_fa": "کاهش تنش منجر به آتش‌بس",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6195,15 +6212,15 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "فشار بین‌المللی",
-          "خستگی جنگی"
+          "مذاکرات دیپلماتیک",
+          "فشار بین‌المللی"
         ]
       },
       {
         "id": "B",
         "title": "Prolonged Multi-Front Regional War",
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
-        "probability": 50,
+        "probability": 45,
         "color": "red",
         "description": "Continued low-intensity conflict",
         "description_fa": "ادامه درگیری با شدت کم",
@@ -6216,7 +6233,7 @@
         ],
         "drivers_fa": [
           "حملات پراکنده",
-          "عدم توافق دیپلماتیک"
+          "عدم توافق صلح"
         ]
       },
       {
@@ -6225,7 +6242,7 @@
         "title_fa": "شکست و فروپاشی نظام",
         "probability": 40,
         "color": "green",
-        "description": "Escalation to full-scale war",
+        "description": "Escalation into full-scale war",
         "description_fa": "تشدید به جنگ تمام‌عیار",
         "drivers": [
           "Basij strikes (regime coercion↓)",
@@ -6728,7 +6745,8 @@
         "20 Nov",
         "22 Nov",
         "29 Nov",
-        "30 Nov"
+        "30 Nov",
+        "1 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -7485,7 +7503,8 @@
         "20 Nov",
         "22 Nov",
         "29 Nov",
-        "30 Nov"
+        "30 Nov",
+        "1 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -8046,7 +8065,8 @@
         "20 Nov",
         "22 Nov",
         "29 Nov",
-        "30 Nov"
+        "30 Nov",
+        "1 Dec"
       ],
       "daily_bm": [
         200,
@@ -8468,7 +8488,8 @@
         "20 Nov",
         "22 Nov",
         "29 Nov",
-        "30 Nov"
+        "30 Nov",
+        "1 Dec"
       ],
       "data": [
         1.5,
@@ -8885,7 +8906,8 @@
         106.0,
         150.0,
         105.0,
-        150.0
+        150.0,
+        89.42
       ]
     },
     "hormuz_transit": {
@@ -9099,8 +9121,8 @@
         "ج: فروپاشی نظام"
       ],
       "data": [
-        10,
-        50,
+        15,
+        45,
         40
       ],
       "colors": [
