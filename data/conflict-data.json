@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-01",
-    "update_time": "23:17 EST",
-    "day_number": 221,
+    "last_updated": "2026-12-02",
+    "update_time": "04:26 EST",
+    "day_number": 222,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -4102,6 +4102,23 @@
         "events": "Israeli Prime Minister Netanyahu considered strikes on Iran but was discouraged by the U.S.; reports suggest Iran used Starlink for military operations.",
         "events_fa": "نخست‌وزیر اسرائیل نتانیاهو حملاتی به ایران را در نظر داشت اما توسط ایالات متحده منصرف شد؛ گزارش‌ها حاکی از آن است که ایران از استارلینک برای عملیات نظامی استفاده کرده است.",
         "highlight": false
+      },
+      {
+        "day": 222,
+        "date": "2 Dec",
+        "date_fa": "۲ دسامبر",
+        "waves": "6",
+        "iran_dead": "6",
+        "isr_dead": "0",
+        "us_dead": "0",
+        "other": "0",
+        "other_fa": "۰",
+        "iran_bms": "4",
+        "iran_drones": "2",
+        "targets": "U.S. bases in Kuwait",
+        "events": "Iran launched 6 missiles and drones targeting U.S. bases in Kuwait; all were intercepted without casualties.",
+        "events_fa": "ایران ۶ موشک و پهپاد به سمت پایگاه‌های آمریکا در کویت پرتاب کرد؛ همه رهگیری شدند و تلفات نداشتند.",
+        "highlight": false
       }
     ]
   },
@@ -5998,6 +6015,21 @@
         "location_fa": "پایگاه هوایی العدید، قطر",
         "cause": "Missile attack",
         "cause_fa": "حمله موشکی"
+      },
+      {
+        "num": 126,
+        "name": "Maj. Stephen Ramsbottom",
+        "rank": "Major",
+        "rank_fa": "سرگرد",
+        "age": 35,
+        "hometown": "Des Moines, Iowa",
+        "unit": "103rd Expeditionary Sustainment Command",
+        "date": "1 Mar",
+        "date_fa": "۱ مارس",
+        "location": "Port Shuaiba, Kuwait",
+        "location_fa": "بندر شعیبه، کویت",
+        "cause": "Drone strike",
+        "cause_fa": "حمله پهپادی"
       }
     ],
     "aircraft_losses": [
@@ -6200,10 +6232,10 @@
         "id": "A",
         "title": "Attritional Stalemate → Negotiated Ceasefire",
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
-        "probability": 15,
+        "probability": 10,
         "color": "amber",
-        "description": "De-escalation leading to ceasefire",
-        "description_fa": "کاهش تنش منجر به آتش‌بس",
+        "description": "Ceasefire and diplomatic resolution",
+        "description_fa": "آتش‌بس و حل دیپلماتیک",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6212,15 +6244,15 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "مذاکرات دیپلماتیک",
-          "فشار بین‌المللی"
+          "تلاش‌های میانجی‌گری قطر",
+          "فشارهای بین‌المللی برای پایان دادن به درگیری"
         ]
       },
       {
         "id": "B",
         "title": "Prolonged Multi-Front Regional War",
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
-        "probability": 45,
+        "probability": 50,
         "color": "red",
         "description": "Continued low-intensity conflict",
         "description_fa": "ادامه درگیری با شدت کم",
@@ -6232,8 +6264,8 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "حملات پراکنده",
-          "عدم توافق صلح"
+          "حملات متقابل محدود",
+          "عدم توافق بر سر شرایط آتش‌بس"
         ]
       },
       {
@@ -6252,8 +6284,8 @@
           "3.2M displaced"
         ],
         "drivers_fa": [
-          "حملات گسترده",
-          "شکست مذاکرات"
+          "حملات گسترده‌تر",
+          "شکست مذاکرات دیپلماتیک"
         ]
       }
     ],
@@ -6746,7 +6778,8 @@
         "22 Nov",
         "29 Nov",
         "30 Nov",
-        "1 Dec"
+        "1 Dec",
+        "2 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -6924,7 +6957,8 @@
         1,
         1,
         1,
-        1
+        1,
+        6
       ],
       "iran_bms": [
         200,
@@ -7102,7 +7136,8 @@
         10,
         50,
         50,
-        5
+        5,
+        4
       ],
       "iran_drones": [
         500,
@@ -7279,6 +7314,7 @@
         5,
         20,
         20,
+        2,
         2
       ]
     },
@@ -7504,7 +7540,8 @@
         "22 Nov",
         "29 Nov",
         "30 Nov",
-        "1 Dec"
+        "1 Dec",
+        "2 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -7676,7 +7713,8 @@
         4650,
         5000,
         4600,
-        4700
+        4700,
+        4606
       ],
       "hrana_civilian": [
         133,
@@ -8066,7 +8104,8 @@
         "22 Nov",
         "29 Nov",
         "30 Nov",
-        "1 Dec"
+        "1 Dec",
+        "2 Dec"
       ],
       "daily_bm": [
         200,
@@ -8244,7 +8283,8 @@
         10,
         50,
         50,
-        5
+        5,
+        4
       ],
       "trendline": [
         200,
@@ -8489,7 +8529,8 @@
         "22 Nov",
         "29 Nov",
         "30 Nov",
-        "1 Dec"
+        "1 Dec",
+        "2 Dec"
       ],
       "data": [
         1.5,
@@ -8907,7 +8948,8 @@
         150.0,
         105.0,
         150.0,
-        89.42
+        89.42,
+        95.25
       ]
     },
     "hormuz_transit": {
@@ -9106,7 +9148,8 @@
         85,
         50,
         85,
-        75
+        75,
+        17
       ]
     },
     "scenario_probabilities": {
@@ -9121,8 +9164,8 @@
         "ج: فروپاشی نظام"
       ],
       "data": [
-        15,
-        45,
+        10,
+        50,
         40
       ],
       "colors": [
