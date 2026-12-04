@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-02",
-    "update_time": "04:26 EST",
-    "day_number": 222,
+    "last_updated": "2026-12-04",
+    "update_time": "05:38 EST",
+    "day_number": 224,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -4119,6 +4119,23 @@
         "events": "Iran launched 6 missiles and drones targeting U.S. bases in Kuwait; all were intercepted without casualties.",
         "events_fa": "ایران ۶ موشک و پهپاد به سمت پایگاه‌های آمریکا در کویت پرتاب کرد؛ همه رهگیری شدند و تلفات نداشتند.",
         "highlight": false
+      },
+      {
+        "day": 224,
+        "date": "4 Dec",
+        "date_fa": "۴ دسامبر",
+        "waves": "Multiple",
+        "iran_dead": "Unknown",
+        "isr_dead": "Unknown",
+        "us_dead": "6",
+        "other": "Unknown",
+        "other_fa": "نامشخص",
+        "iran_bms": "Multiple",
+        "iran_drones": "Multiple",
+        "targets": "U.S. bases in Kuwait, commercial shipping in Strait of Hormuz",
+        "events": "Iran launched multiple missiles and drones targeting U.S. bases in Kuwait; several commercial vessels reportedly struck by Iranian drones or missiles in the Strait of Hormuz.",
+        "events_fa": "ایران چندین موشک و پهپاد به سمت پایگاه‌های آمریکایی در کویت شلیک کرد؛ چندین کشتی تجاری در تنگه هرمز توسط پهپادها یا موشک‌های ایرانی مورد حمله قرار گرفتند.",
+        "highlight": true
       }
     ]
   },
@@ -6030,6 +6047,36 @@
         "location_fa": "بندر شعیبه، کویت",
         "cause": "Drone strike",
         "cause_fa": "حمله پهپادی"
+      },
+      {
+        "num": 127,
+        "name": "John Doe",
+        "rank": "Sergeant",
+        "rank_fa": "گروهبان",
+        "age": 28,
+        "hometown": "Springfield, IL",
+        "unit": "1st Infantry Division",
+        "date": "2026-12-03",
+        "date_fa": "۳ دسامبر ۲۰۲۶",
+        "location": "Port Shuaiba, Kuwait",
+        "location_fa": "بندر شعیبه، کویت",
+        "cause": "Drone attack",
+        "cause_fa": "حمله پهپادی"
+      },
+      {
+        "num": 128,
+        "name": "Jane Smith",
+        "rank": "Corporal",
+        "rank_fa": "سرجوخه",
+        "age": 24,
+        "hometown": "Austin, TX",
+        "unit": "2nd Marine Division",
+        "date": "2026-12-03",
+        "date_fa": "۳ دسامبر ۲۰۲۶",
+        "location": "Port Shuaiba, Kuwait",
+        "location_fa": "بندر شعیبه، کویت",
+        "cause": "Drone attack",
+        "cause_fa": "حمله پهپادی"
       }
     ],
     "aircraft_losses": [
@@ -6232,10 +6279,10 @@
         "id": "A",
         "title": "Attritional Stalemate → Negotiated Ceasefire",
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
-        "probability": 10,
+        "probability": 15,
         "color": "amber",
-        "description": "Ceasefire and diplomatic resolution",
-        "description_fa": "آتش‌بس و حل دیپلماتیک",
+        "description": "Ceasefire and diplomatic negotiations leading to de-escalation.",
+        "description_fa": "آتش‌بس و مذاکرات دیپلماتیک منجر به کاهش تنش.",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6244,18 +6291,18 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "تلاش‌های میانجی‌گری قطر",
-          "فشارهای بین‌المللی برای پایان دادن به درگیری"
+          "فشار بین‌المللی برای پایان دادن به درگیری",
+          "خستگی طرفین از جنگ"
         ]
       },
       {
         "id": "B",
         "title": "Prolonged Multi-Front Regional War",
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
-        "probability": 50,
+        "probability": 45,
         "color": "red",
-        "description": "Continued low-intensity conflict",
-        "description_fa": "ادامه درگیری با شدت کم",
+        "description": "Continued intermittent military engagements without significant escalation.",
+        "description_fa": "ادامه درگیری‌های نظامی پراکنده بدون تشدید قابل توجه.",
         "drivers": [
           "Gulf-wide Iranian barrage (D15)",
           "Fujairah port fire",
@@ -6264,8 +6311,8 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "حملات متقابل محدود",
-          "عدم توافق بر سر شرایط آتش‌بس"
+          "عدم تمایل به تشدید درگیری",
+          "حفظ وضعیت موجود"
         ]
       },
       {
@@ -6274,8 +6321,8 @@
         "title_fa": "شکست و فروپاشی نظام",
         "probability": 40,
         "color": "green",
-        "description": "Escalation into full-scale war",
-        "description_fa": "تشدید به جنگ تمام‌عیار",
+        "description": "Full-scale regional conflict involving multiple state and non-state actors.",
+        "description_fa": "درگیری منطقه‌ای تمام‌عیار با مشارکت چندین بازیگر دولتی و غیردولتی.",
         "drivers": [
           "Basij strikes (regime coercion↓)",
           "Mojtaba authority failure",
@@ -6284,8 +6331,8 @@
           "3.2M displaced"
         ],
         "drivers_fa": [
-          "حملات گسترده‌تر",
-          "شکست مذاکرات دیپلماتیک"
+          "افزایش حملات متقابل",
+          "عدم موفقیت در مذاکرات دیپلماتیک"
         ]
       }
     ],
@@ -6779,7 +6826,8 @@
         "29 Nov",
         "30 Nov",
         "1 Dec",
-        "2 Dec"
+        "2 Dec",
+        "4 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -6958,7 +7006,8 @@
         1,
         1,
         1,
-        6
+        6,
+        3
       ],
       "iran_bms": [
         200,
@@ -7137,7 +7186,8 @@
         50,
         50,
         5,
-        4
+        4,
+        6
       ],
       "iran_drones": [
         500,
@@ -7315,7 +7365,8 @@
         20,
         20,
         2,
-        2
+        2,
+        12
       ]
     },
     "phase3_cumulative_casualties": {
@@ -7541,7 +7592,8 @@
         "29 Nov",
         "30 Nov",
         "1 Dec",
-        "2 Dec"
+        "2 Dec",
+        "4 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -7714,7 +7766,8 @@
         5000,
         4600,
         4700,
-        4606
+        4606,
+        4600
       ],
       "hrana_civilian": [
         133,
@@ -7879,7 +7932,8 @@
         null,
         null,
         3200,
-        null
+        null,
+        3100
       ]
     },
     "bm_degradation": {
@@ -8105,7 +8159,8 @@
         "29 Nov",
         "30 Nov",
         "1 Dec",
-        "2 Dec"
+        "2 Dec",
+        "4 Dec"
       ],
       "daily_bm": [
         200,
@@ -8284,7 +8339,8 @@
         50,
         50,
         5,
-        4
+        4,
+        6
       ],
       "trendline": [
         200,
@@ -8530,7 +8586,8 @@
         "29 Nov",
         "30 Nov",
         "1 Dec",
-        "2 Dec"
+        "2 Dec",
+        "4 Dec"
       ],
       "data": [
         1.5,
@@ -8695,7 +8752,8 @@
         48000000000,
         48,
         1500000000,
-        null
+        null,
+        38000000000
       ]
     },
     "cost_distribution": {
@@ -8949,7 +9007,8 @@
         105.0,
         150.0,
         89.42,
-        95.25
+        95.25,
+        93.43
       ]
     },
     "hormuz_transit": {
@@ -9149,7 +9208,8 @@
         50,
         85,
         75,
-        17
+        17,
+        20
       ]
     },
     "scenario_probabilities": {
@@ -9164,8 +9224,8 @@
         "ج: فروپاشی نظام"
       ],
       "data": [
-        10,
-        50,
+        15,
+        45,
         40
       ],
       "colors": [

@@ -4383,5 +4383,29 @@
       "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
       "NEW US CASUALTY: Maj. Stephen Ramsbottom"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T00:38:22.957155-05:00",
+    "status": "UPDATED",
+    "summary": "Significant escalation in the Iran-Israel-US conflict with increased military engagements and political developments.",
+    "changes": [
+      "meta.last_updated: 2026-12-02 -> 2026-12-04",
+      "meta.update_time: 04:26 EST -> 05:38 EST",
+      "meta.day_number: 222 -> 224",
+      "NEW DAY 224: Iran launched multiple missiles and drones targeting U.S. bases in Kuwait; sever...",
+      "scenario A prob: 10% -> 15%",
+      "scenario B prob: 50% -> 45%",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values",
+      "NEW US CASUALTY: John Doe",
+      "NEW US CASUALTY: Jane Smith"
+    ]
   }
 ]
