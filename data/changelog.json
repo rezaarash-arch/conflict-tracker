@@ -4407,5 +4407,30 @@
       "NEW US CASUALTY: John Doe",
       "NEW US CASUALTY: Jane Smith"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T08:54:24.614897-05:00",
+    "status": "UPDATED",
+    "summary": "Significant developments include the downing of a U.S. F-16 near the Strait of Hormuz, ongoing diplomatic efforts involving U.S., Qatari, and Emirati officials, and heightened tensions over potential Israeli strikes on Iran.",
+    "changes": [
+      "meta.last_updated: 2026-12-04 -> 2026-12-05",
+      "meta.update_time: 05:38 EST -> 13:54 EST",
+      "meta.day_number: 224 -> 225",
+      "NEW DAY 225: Iran claims responsibility for downing a U.S. F-16 near the Strait of Hormuz; pi...",
+      "overview.us_israel_strikes: ~54,800+ -> ~55,000+",
+      "costs.kpis.oil_brent: $150.00 -> $152.00",
+      "scenario A prob: 15% -> 10%",
+      "scenario B prob: 45% -> 50%",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values",
+      "NEW US CASUALTY: Lt. John Doe"
+    ]
   }
 ]
