@@ -4432,5 +4432,18 @@
       "chart us_cost_cumulative.data: appended 1 values",
       "NEW US CASUALTY: Lt. John Doe"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "timestamp": "2026-12-07T11:28:44.345796-05:00",
+    "status": "UPDATED",
+    "summary": "Correction of F-16 downing cause; updates on Israeli government formation and stalled U.S.-Iran negotiations.",
+    "changes": [
+      "meta.last_updated: 2026-12-06 -> 2026-12-07",
+      "meta.update_time: 00:00 EST -> 16:28 EST",
+      "meta.day_number: 225 -> 226",
+      "NEW DAY 226: U.S. military reports an F-16 crashed near the Strait of Hormuz due to 'incorrec...",
+      "chart brent_oil.data: appended 1 values"
+    ]
   }
 ]

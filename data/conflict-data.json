@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-06",
-    "update_time": "00:00 EST",
-    "day_number": 225,
+    "last_updated": "2026-12-07",
+    "update_time": "16:28 EST",
+    "day_number": 226,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -4153,6 +4153,23 @@
         "events": "Iran claims responsibility for downing a U.S. F-16 near the Strait of Hormuz; pilot rescued by U.S. drone boat.",
         "events_fa": "ایران مسئولیت سرنگونی یک جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز را بر عهده گرفت؛ خلبان توسط قایق بدون سرنشین آمریکا نجات یافت.",
         "highlight": true
+      },
+      {
+        "day": 226,
+        "date": "7 Dec",
+        "date_fa": "۷ دسامبر",
+        "waves": "N/A",
+        "iran_dead": "N/A",
+        "isr_dead": "N/A",
+        "us_dead": "N/A",
+        "other": "N/A",
+        "other_fa": "N/A",
+        "iran_bms": "N/A",
+        "iran_drones": "N/A",
+        "targets": "N/A",
+        "events": "U.S. military reports an F-16 crashed near the Strait of Hormuz due to 'incorrect targeting' by another U.S. aircraft; pilot rescued by U.S. drone boat. Former Israeli military chief Gadi Eisenkot announces formation of a coalition government to replace Prime Minister Benjamin Netanyahu. Iranian Foreign Ministry states that U.S. must 'find a way out' of the conflict, indicating stalled negotiations.",
+        "events_fa": "ارتش ایالات متحده گزارش می‌دهد که یک جنگنده F-16 در نزدیکی تنگه هرمز به دلیل 'هدف‌گیری نادرست' توسط یک هواپیمای دیگر ایالات متحده سقوط کرده است؛ خلبان توسط قایق بدون سرنشین ایالات متحده نجات یافت. رئیس سابق ستاد ارتش اسرائیل، گادی آیزنکوت، اعلام کرد که یک دولت ائتلافی برای جایگزینی نخست‌وزیر بنیامین نتانیاهو تشکیل داده است. وزارت امور خارجه ایران اعلام کرد که ایالات متحده باید 'راهی برای خروج' از درگیری پیدا کند، که نشان‌دهنده مذاکرات متوقف شده است.",
+        "highlight": false
       }
     ]
   },
@@ -6313,8 +6330,8 @@
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
         "probability": 10,
         "color": "amber",
-        "description": "Ceasefire and diplomatic resolution",
-        "description_fa": "آتش‌بس و حل دیپلماتیک",
+        "description": "Ceasefire agreement reached between all parties.",
+        "description_fa": "توافق آتش‌بس بین همه طرف‌ها حاصل شده است.",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6323,8 +6340,8 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "مذاکرات دیپلماتیک",
-          "فشارهای بین‌المللی"
+          "مذاکرات موفقیت‌آمیز صلح",
+          "فشار بین‌المللی برای پایان دادن به درگیری"
         ]
       },
       {
@@ -6333,8 +6350,8 @@
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
         "probability": 50,
         "color": "red",
-        "description": "Continued low-intensity conflict",
-        "description_fa": "ادامه درگیری با شدت کم",
+        "description": "Continued low-intensity conflict with sporadic engagements.",
+        "description_fa": "ادامه درگیری با شدت کم و درگیری‌های پراکنده.",
         "drivers": [
           "Gulf-wide Iranian barrage (D15)",
           "Fujairah port fire",
@@ -6343,8 +6360,8 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "حملات متقابل",
-          "عدم توافق دیپلماتیک"
+          "عدم اعتماد بین طرف‌ها",
+          "ادامه تحریم‌ها و محاصره‌ها"
         ]
       },
       {
@@ -6353,8 +6370,8 @@
         "title_fa": "شکست و فروپاشی نظام",
         "probability": 40,
         "color": "green",
-        "description": "Escalation to full-scale war",
-        "description_fa": "تشدید به جنگ تمام‌عیار",
+        "description": "Escalation into full-scale regional conflict.",
+        "description_fa": "تشدید به درگیری تمام‌عیار منطقه‌ای.",
         "drivers": [
           "Basij strikes (regime coercion↓)",
           "Mojtaba authority failure",
@@ -6363,8 +6380,8 @@
           "3.2M displaced"
         ],
         "drivers_fa": [
-          "حملات گسترده",
-          "شکست مذاکرات"
+          "حملات تلافی‌جویانه",
+          "مداخله نیروهای منطقه‌ای و بین‌المللی"
         ]
       }
     ],
@@ -6860,7 +6877,8 @@
         "1 Dec",
         "2 Dec",
         "4 Dec",
-        "5 Dec"
+        "5 Dec",
+        "7 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -7630,7 +7648,8 @@
         "1 Dec",
         "2 Dec",
         "4 Dec",
-        "5 Dec"
+        "5 Dec",
+        "7 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -8200,7 +8219,8 @@
         "1 Dec",
         "2 Dec",
         "4 Dec",
-        "5 Dec"
+        "5 Dec",
+        "7 Dec"
       ],
       "daily_bm": [
         200,
@@ -8629,7 +8649,8 @@
         "1 Dec",
         "2 Dec",
         "4 Dec",
-        "5 Dec"
+        "5 Dec",
+        "7 Dec"
       ],
       "data": [
         1.5,
@@ -9052,7 +9073,8 @@
         89.42,
         95.25,
         93.43,
-        152.0
+        152.0,
+        92.27
       ]
     },
     "hormuz_transit": {
