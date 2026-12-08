@@ -4445,5 +4445,25 @@
       "NEW DAY 226: U.S. military reports an F-16 crashed near the Strait of Hormuz due to 'incorrec...",
       "chart brent_oil.data: appended 1 values"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T11:03:21.813089-05:00",
+    "status": "UPDATED",
+    "summary": "Updated casualty figures, military actions, and political developments as of December 8, 2026.",
+    "changes": [
+      "meta.last_updated: 2026-12-07 -> 2026-12-08",
+      "meta.update_time: 16:28 EST -> 16:03 EST",
+      "meta.day_number: 226 -> 284",
+      "NEW DAY 284: U.S. CENTCOM reports disabling the Angola-flagged tanker M/T Fogas in the Gulf o...",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values"
+    ]
   }
 ]

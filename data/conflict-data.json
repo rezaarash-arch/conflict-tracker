@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-07",
-    "update_time": "16:28 EST",
-    "day_number": 226,
+    "last_updated": "2026-12-08",
+    "update_time": "16:03 EST",
+    "day_number": 284,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -4170,6 +4170,23 @@
         "events": "U.S. military reports an F-16 crashed near the Strait of Hormuz due to 'incorrect targeting' by another U.S. aircraft; pilot rescued by U.S. drone boat. Former Israeli military chief Gadi Eisenkot announces formation of a coalition government to replace Prime Minister Benjamin Netanyahu. Iranian Foreign Ministry states that U.S. must 'find a way out' of the conflict, indicating stalled negotiations.",
         "events_fa": "ارتش ایالات متحده گزارش می‌دهد که یک جنگنده F-16 در نزدیکی تنگه هرمز به دلیل 'هدف‌گیری نادرست' توسط یک هواپیمای دیگر ایالات متحده سقوط کرده است؛ خلبان توسط قایق بدون سرنشین ایالات متحده نجات یافت. رئیس سابق ستاد ارتش اسرائیل، گادی آیزنکوت، اعلام کرد که یک دولت ائتلافی برای جایگزینی نخست‌وزیر بنیامین نتانیاهو تشکیل داده است. وزارت امور خارجه ایران اعلام کرد که ایالات متحده باید 'راهی برای خروج' از درگیری پیدا کند، که نشان‌دهنده مذاکرات متوقف شده است.",
         "highlight": false
+      },
+      {
+        "day": 284,
+        "date": "8 Dec",
+        "date_fa": "۸ دسامبر",
+        "waves": "14",
+        "iran_dead": "Unknown",
+        "isr_dead": "Unknown",
+        "us_dead": "Unknown",
+        "other": "Unknown",
+        "other_fa": "نامشخص",
+        "iran_bms": "Unknown",
+        "iran_drones": "Unknown",
+        "targets": "Unknown",
+        "events": "U.S. CENTCOM reports disabling the Angola-flagged tanker M/T Fogas in the Gulf of Oman on December 6, citing attempts to evade the blockade. Indirect U.S.-Iran talks are near deadlock over Tehran's conditions for reopening the Strait of Hormuz. Iranian Foreign Minister Abbas Araghchi calls for a deal that 'ensures real peace' and warns the country is 'more prepared than ever to fight back hard.'",
+        "events_fa": "سنتکام ایالات متحده گزارش می‌دهد که تانکر با پرچم آنگولا M/T Fogas را در خلیج عمان در ۶ دسامبر غیرفعال کرده است، با اشاره به تلاش‌ها برای دور زدن محاصره. مذاکرات غیرمستقیم بین ایالات متحده و ایران بر سر شرایط تهران برای بازگشایی تنگه هرمز به بن‌بست نزدیک شده است. وزیر امور خارجه ایران، عباس عراقچی، خواستار توافقی است که 'صلح واقعی' را تضمین کند و هشدار می‌دهد که کشور 'بیش از هر زمان دیگری آماده است تا به شدت مقابله کند.'",
+        "highlight": false
       }
     ]
   },
@@ -6330,8 +6347,8 @@
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
         "probability": 10,
         "color": "amber",
-        "description": "Ceasefire agreement reached between all parties.",
-        "description_fa": "توافق آتش‌بس بین همه طرف‌ها حاصل شده است.",
+        "description": "Ceasefire and diplomatic resolution",
+        "description_fa": "آتش‌بس و حل دیپلماتیک",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6340,8 +6357,8 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "مذاکرات موفقیت‌آمیز صلح",
-          "فشار بین‌المللی برای پایان دادن به درگیری"
+          "مذاکرات جاری",
+          "فشارهای بین‌المللی"
         ]
       },
       {
@@ -6350,8 +6367,8 @@
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
         "probability": 50,
         "color": "red",
-        "description": "Continued low-intensity conflict with sporadic engagements.",
-        "description_fa": "ادامه درگیری با شدت کم و درگیری‌های پراکنده.",
+        "description": "Continued low-intensity conflict",
+        "description_fa": "ادامه درگیری با شدت کم",
         "drivers": [
           "Gulf-wide Iranian barrage (D15)",
           "Fujairah port fire",
@@ -6360,8 +6377,8 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "عدم اعتماد بین طرف‌ها",
-          "ادامه تحریم‌ها و محاصره‌ها"
+          "حملات متقابل",
+          "بن‌بست مذاکرات"
         ]
       },
       {
@@ -6370,8 +6387,8 @@
         "title_fa": "شکست و فروپاشی نظام",
         "probability": 40,
         "color": "green",
-        "description": "Escalation into full-scale regional conflict.",
-        "description_fa": "تشدید به درگیری تمام‌عیار منطقه‌ای.",
+        "description": "Escalation to full-scale war",
+        "description_fa": "تشدید به جنگ تمام‌عیار",
         "drivers": [
           "Basij strikes (regime coercion↓)",
           "Mojtaba authority failure",
@@ -6380,8 +6397,8 @@
           "3.2M displaced"
         ],
         "drivers_fa": [
-          "حملات تلافی‌جویانه",
-          "مداخله نیروهای منطقه‌ای و بین‌المللی"
+          "حملات جدید",
+          "شکست مذاکرات"
         ]
       }
     ],
@@ -6878,7 +6895,8 @@
         "2 Dec",
         "4 Dec",
         "5 Dec",
-        "7 Dec"
+        "7 Dec",
+        "8 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -7059,7 +7077,8 @@
         1,
         6,
         3,
-        1
+        1,
+        14
       ],
       "iran_bms": [
         200,
@@ -7240,7 +7259,8 @@
         5,
         4,
         6,
-        5
+        5,
+        14
       ],
       "iran_drones": [
         500,
@@ -7420,7 +7440,8 @@
         2,
         2,
         12,
-        2
+        2,
+        0
       ]
     },
     "phase3_cumulative_casualties": {
@@ -7649,7 +7670,8 @@
         "2 Dec",
         "4 Dec",
         "5 Dec",
-        "7 Dec"
+        "7 Dec",
+        "8 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -7824,7 +7846,8 @@
         4700,
         4606,
         4600,
-        4700
+        4700,
+        4600
       ],
       "hrana_civilian": [
         133,
@@ -7991,7 +8014,8 @@
         3200,
         null,
         3100,
-        3200
+        3200,
+        0
       ]
     },
     "bm_degradation": {
@@ -8220,7 +8244,8 @@
         "2 Dec",
         "4 Dec",
         "5 Dec",
-        "7 Dec"
+        "7 Dec",
+        "8 Dec"
       ],
       "daily_bm": [
         200,
@@ -8401,7 +8426,8 @@
         5,
         4,
         6,
-        5
+        5,
+        14
       ],
       "trendline": [
         200,
@@ -8650,7 +8676,8 @@
         "2 Dec",
         "4 Dec",
         "5 Dec",
-        "7 Dec"
+        "7 Dec",
+        "8 Dec"
       ],
       "data": [
         1.5,
@@ -8817,7 +8844,8 @@
         1500000000,
         null,
         38000000000,
-        39000000000
+        39000000000,
+        102
       ]
     },
     "cost_distribution": {
@@ -9074,7 +9102,8 @@
         95.25,
         93.43,
         152.0,
-        92.27
+        92.27,
+        89.73
       ]
     },
     "hormuz_transit": {
@@ -9276,7 +9305,8 @@
         75,
         17,
         20,
-        85
+        85,
+        20
       ]
     },
     "scenario_probabilities": {
