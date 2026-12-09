@@ -4465,5 +4465,26 @@
       "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
       "chart us_cost_cumulative.data: appended 1 values"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "timestamp": "2026-12-09T13:33:41.443340-05:00",
+    "status": "UPDATED",
+    "summary": "New developments include a Houthi missile attack on Riyadh's Kingdom Tower injuring 13, the U.S. imposing additional sanctions on Iran, and Iran reporting oil tankers struck by mines in the Strait of Hormuz.",
+    "changes": [
+      "meta.last_updated: 2026-12-08 -> 2026-12-09",
+      "meta.update_time: 16:03 EST -> 18:33 EST",
+      "meta.day_number: 284 -> 285",
+      "NEW DAY 285: Houthi missile attack on Riyadh's Kingdom Tower injures 13; U.S. imposes new san...",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values",
+      "NEW US CASUALTY: John Doe"
+    ]
   }
 ]
