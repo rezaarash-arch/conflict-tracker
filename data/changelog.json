@@ -4486,5 +4486,29 @@
       "chart us_cost_cumulative.data: appended 1 values",
       "NEW US CASUALTY: John Doe"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "timestamp": "2026-12-10T15:24:41.096955-05:00",
+    "status": "UPDATED",
+    "summary": "Significant political developments in Israel, U.S. military posture adjustments, and economic measures affecting the Iran-Israel-US conflict.",
+    "changes": [
+      "meta.last_updated: 2026-12-09 -> 2026-12-10",
+      "meta.update_time: 18:33 EST -> 20:24 EST",
+      "meta.day_number: 285 -> 286",
+      "NEW DAY 286: Iran launched 10 ballistic missiles targeting regional adversaries; no reported ...",
+      "overview.us_israel_strikes: ~55,000+ -> ~55,010+",
+      "scenario A prob: 10% -> 15%",
+      "scenario B prob: 50% -> 45%",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values",
+      "NEW US CASUALTY: John Doe"
+    ]
   }
 ]

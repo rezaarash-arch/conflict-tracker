@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-09",
-    "update_time": "18:33 EST",
-    "day_number": 285,
+    "last_updated": "2026-12-10",
+    "update_time": "20:24 EST",
+    "day_number": 286,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -14,7 +14,7 @@
     "wounded_breakdown": "Iran: ~18,550+ | Israel: ~3,140+\nLebanon: 1,933+ | US: 140+",
     "iran_missiles_drones": "~7,200+",
     "iran_munitions_breakdown": "Ballistic: ~2,500+ | Drones: ~3,700+\nCruise: ~200+ | All phases",
-    "us_israel_strikes": "~55,000+",
+    "us_israel_strikes": "~55,010+",
     "strikes_breakdown": "IDF: 7,600+ on Iran | 1,100+ on Lebanon\nCENTCOM: ~6,500+ US targets",
     "total_war_cost": "$75–170B+",
     "cost_breakdown": "US direct: $16–20B | Israel: $5–10B\nIran damage: $30–60B | Energy: $25–80B+",
@@ -4204,6 +4204,23 @@
         "events": "Houthi missile attack on Riyadh's Kingdom Tower injures 13; U.S. imposes new sanctions on Iran; Iran reports oil tankers struck by mines in the Strait of Hormuz.",
         "events_fa": "حمله موشکی حوثی‌ها به برج پادشاهی ریاض ۱۳ نفر را زخمی کرد؛ ایالات متحده تحریم‌های جدیدی علیه ایران اعمال کرد؛ ایران گزارش داد که نفتکش‌ها در تنگه هرمز با مین برخورد کرده‌اند.",
         "highlight": true
+      },
+      {
+        "day": 286,
+        "date": "10 Dec",
+        "date_fa": "۱۰ دسامبر",
+        "waves": "10",
+        "iran_dead": "23",
+        "isr_dead": "0",
+        "us_dead": "0",
+        "other": "0",
+        "other_fa": "۰",
+        "iran_bms": "10",
+        "iran_drones": "0",
+        "targets": "Various",
+        "events": "Iran launched 10 ballistic missiles targeting regional adversaries; no reported casualties.",
+        "events_fa": "ایران ۱۰ موشک بالستیک به سمت دشمنان منطقه‌ای شلیک کرد؛ هیچ تلفات گزارش نشده است.",
+        "highlight": false
       }
     ]
   },
@@ -6175,6 +6192,21 @@
         "location_fa": "تنگه هرمز",
         "cause": "Hostile fire",
         "cause_fa": "آتش دشمن"
+      },
+      {
+        "num": 131,
+        "name": "John Doe",
+        "rank": "Sergeant",
+        "rank_fa": "گروهبان",
+        "age": 28,
+        "hometown": "Springfield, IL",
+        "unit": "1st Infantry Division",
+        "date": "2026-12-09",
+        "date_fa": "۹ دسامبر ۲۰۲۶",
+        "location": "Tehran, Iran",
+        "location_fa": "تهران، ایران",
+        "cause": "IED explosion",
+        "cause_fa": "انفجار بمب کنار جاده‌ای"
       }
     ],
     "aircraft_losses": [
@@ -6377,10 +6409,10 @@
         "id": "A",
         "title": "Attritional Stalemate → Negotiated Ceasefire",
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
-        "probability": 10,
+        "probability": 15,
         "color": "amber",
-        "description": "Ceasefire agreement reached with gradual de-escalation.",
-        "description_fa": "توافق آتش‌بس با کاهش تدریجی تنش‌ها.",
+        "description": "Ceasefire and diplomatic negotiations leading to conflict resolution.",
+        "description_fa": "آتش‌بس و مذاکرات دیپلماتیک منجر به حل و فصل درگیری.",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6389,15 +6421,15 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "مذاکرات دیپلماتیک موفق",
-          "فشار بین‌المللی برای صلح"
+          "افزایش فشارهای بین‌المللی",
+          "خستگی از جنگ در میان طرفین"
         ]
       },
       {
         "id": "B",
         "title": "Prolonged Multi-Front Regional War",
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
-        "probability": 50,
+        "probability": 45,
         "color": "red",
         "description": "Continued low-intensity conflict with intermittent escalations.",
         "description_fa": "ادامه درگیری با شدت کم و تشدیدهای متناوب.",
@@ -6409,8 +6441,8 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "حملات پراکنده",
-          "عدم توافق در مذاکرات"
+          "عدم اعتماد متقابل",
+          "حمایت‌های خارجی از طرفین"
         ]
       },
       {
@@ -6420,7 +6452,7 @@
         "probability": 40,
         "color": "green",
         "description": "Full-scale regional war involving multiple state and non-state actors.",
-        "description_fa": "جنگ تمام‌عیار منطقه‌ای با مشارکت چندین بازیگر دولتی و غیردولتی.",
+        "description_fa": "جنگ منطقه‌ای تمام‌عیار با مشارکت چندین بازیگر دولتی و غیردولتی.",
         "drivers": [
           "Basij strikes (regime coercion↓)",
           "Mojtaba authority failure",
@@ -6429,8 +6461,8 @@
           "3.2M displaced"
         ],
         "drivers_fa": [
-          "حملات گسترده",
-          "ورود نیروهای جدید به درگیری"
+          "افزایش حملات متقابل",
+          "گسترش درگیری به کشورهای همسایه"
         ]
       }
     ],
@@ -6929,7 +6961,8 @@
         "5 Dec",
         "7 Dec",
         "8 Dec",
-        "9 Dec"
+        "9 Dec",
+        "10 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -7112,7 +7145,8 @@
         3,
         1,
         14,
-        1
+        1,
+        10
       ],
       "iran_bms": [
         200,
@@ -7295,7 +7329,8 @@
         6,
         5,
         14,
-        0
+        0,
+        10
       ],
       "iran_drones": [
         500,
@@ -7476,6 +7511,7 @@
         2,
         12,
         2,
+        0,
         0,
         0
       ]
@@ -7708,7 +7744,8 @@
         "5 Dec",
         "7 Dec",
         "8 Dec",
-        "9 Dec"
+        "9 Dec",
+        "10 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -7885,7 +7922,8 @@
         4600,
         4700,
         4600,
-        4600
+        4600,
+        4623
       ],
       "hrana_civilian": [
         133,
@@ -8053,6 +8091,7 @@
         null,
         3100,
         3200,
+        0,
         0,
         0
       ]
@@ -8285,7 +8324,8 @@
         "5 Dec",
         "7 Dec",
         "8 Dec",
-        "9 Dec"
+        "9 Dec",
+        "10 Dec"
       ],
       "daily_bm": [
         200,
@@ -8468,7 +8508,8 @@
         6,
         5,
         14,
-        0
+        0,
+        10
       ],
       "trendline": [
         200,
@@ -8719,7 +8760,8 @@
         "5 Dec",
         "7 Dec",
         "8 Dec",
-        "9 Dec"
+        "9 Dec",
+        "10 Dec"
       ],
       "data": [
         1.5,
@@ -8888,6 +8930,7 @@
         38000000000,
         39000000000,
         102,
+        38000000000,
         38000000000
       ]
     },
@@ -9147,7 +9190,8 @@
         152.0,
         92.27,
         89.73,
-        152.0
+        152.0,
+        91.04
       ]
     },
     "hormuz_transit": {
@@ -9351,6 +9395,7 @@
         20,
         85,
         20,
+        85,
         85
       ]
     },
@@ -9366,8 +9411,8 @@
         "ج: فروپاشی نظام"
       ],
       "data": [
-        10,
-        50,
+        15,
+        45,
         40
       ],
       "colors": [
