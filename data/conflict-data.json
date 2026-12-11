@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-10",
-    "update_time": "20:24 EST",
-    "day_number": 286,
+    "last_updated": "2026-12-11",
+    "update_time": "21:31 EST",
+    "day_number": 287,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -4221,6 +4221,23 @@
         "events": "Iran launched 10 ballistic missiles targeting regional adversaries; no reported casualties.",
         "events_fa": "ایران ۱۰ موشک بالستیک به سمت دشمنان منطقه‌ای شلیک کرد؛ هیچ تلفات گزارش نشده است.",
         "highlight": false
+      },
+      {
+        "day": 287,
+        "date": "11 Dec",
+        "date_fa": "۱۱ دسامبر",
+        "waves": "1",
+        "iran_dead": "0",
+        "isr_dead": "0",
+        "us_dead": "0",
+        "other": "0",
+        "other_fa": "۰",
+        "iran_bms": "3",
+        "iran_drones": "0",
+        "targets": "Regional adversaries",
+        "events": "Iran launched 3 ballistic missiles targeting regional adversaries; no reported casualties.",
+        "events_fa": "ایران ۳ موشک بالستیک به سوی دشمنان منطقه‌ای شلیک کرد؛ هیچ تلفات گزارش نشده است.",
+        "highlight": false
       }
     ]
   },
@@ -6421,8 +6438,8 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "افزایش فشارهای بین‌المللی",
-          "خستگی از جنگ در میان طرفین"
+          "تغییرات سیاسی در اسرائیل",
+          "فشارهای بین‌المللی"
         ]
       },
       {
@@ -6441,8 +6458,8 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "عدم اعتماد متقابل",
-          "حمایت‌های خارجی از طرفین"
+          "حملات موشکی ایران",
+          "تحریم‌های اقتصادی"
         ]
       },
       {
@@ -6451,8 +6468,8 @@
         "title_fa": "شکست و فروپاشی نظام",
         "probability": 40,
         "color": "green",
-        "description": "Full-scale regional war involving multiple state and non-state actors.",
-        "description_fa": "جنگ منطقه‌ای تمام‌عیار با مشارکت چندین بازیگر دولتی و غیردولتی.",
+        "description": "Full-scale military escalation involving multiple regional actors.",
+        "description_fa": "تشدید نظامی تمام‌عیار با مشارکت چندین بازیگر منطقه‌ای.",
         "drivers": [
           "Basij strikes (regime coercion↓)",
           "Mojtaba authority failure",
@@ -6461,8 +6478,8 @@
           "3.2M displaced"
         ],
         "drivers_fa": [
-          "افزایش حملات متقابل",
-          "گسترش درگیری به کشورهای همسایه"
+          "حملات به کشتی‌رانی",
+          "افزایش تنش‌های مرزی"
         ]
       }
     ],
@@ -6962,7 +6979,8 @@
         "7 Dec",
         "8 Dec",
         "9 Dec",
-        "10 Dec"
+        "10 Dec",
+        "11 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -7146,7 +7164,8 @@
         1,
         14,
         1,
-        10
+        10,
+        1
       ],
       "iran_bms": [
         200,
@@ -7330,7 +7349,8 @@
         5,
         14,
         0,
-        10
+        10,
+        3
       ],
       "iran_drones": [
         500,
@@ -7511,6 +7531,7 @@
         2,
         12,
         2,
+        0,
         0,
         0,
         0
@@ -7745,7 +7766,8 @@
         "7 Dec",
         "8 Dec",
         "9 Dec",
-        "10 Dec"
+        "10 Dec",
+        "11 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -8325,7 +8347,8 @@
         "7 Dec",
         "8 Dec",
         "9 Dec",
-        "10 Dec"
+        "10 Dec",
+        "11 Dec"
       ],
       "daily_bm": [
         200,
@@ -8509,7 +8532,8 @@
         5,
         14,
         0,
-        10
+        10,
+        3
       ],
       "trendline": [
         200,
@@ -8761,7 +8785,8 @@
         "7 Dec",
         "8 Dec",
         "9 Dec",
-        "10 Dec"
+        "10 Dec",
+        "11 Dec"
       ],
       "data": [
         1.5,
@@ -9191,6 +9216,7 @@
         92.27,
         89.73,
         152.0,
+        91.04,
         91.04
       ]
     },

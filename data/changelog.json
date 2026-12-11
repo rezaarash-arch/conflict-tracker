@@ -4510,5 +4510,21 @@
       "chart us_cost_cumulative.data: appended 1 values",
       "NEW US CASUALTY: John Doe"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T16:31:55.055608-05:00",
+    "status": "UPDATED",
+    "summary": "Significant political developments in Israel and Iran, energy shortages in Tehran, and updated oil prices.",
+    "changes": [
+      "meta.last_updated: 2026-12-10 -> 2026-12-11",
+      "meta.update_time: 20:24 EST -> 21:31 EST",
+      "meta.day_number: 286 -> 287",
+      "NEW DAY 287: Iran launched 3 ballistic missiles targeting regional adversaries; no reported c...",
+      "chart brent_oil.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values"
+    ]
   }
 ]
