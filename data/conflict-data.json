@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-11",
-    "update_time": "21:31 EST",
-    "day_number": 287,
+    "last_updated": "2026-12-12",
+    "update_time": "20:15 EST",
+    "day_number": 288,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -4238,6 +4238,23 @@
         "events": "Iran launched 3 ballistic missiles targeting regional adversaries; no reported casualties.",
         "events_fa": "ایران ۳ موشک بالستیک به سوی دشمنان منطقه‌ای شلیک کرد؛ هیچ تلفات گزارش نشده است.",
         "highlight": false
+      },
+      {
+        "day": 288,
+        "date": "12 Dec",
+        "date_fa": "۱۲ دسامبر",
+        "waves": "1",
+        "iran_dead": "0",
+        "isr_dead": "0",
+        "us_dead": "0",
+        "other": "0",
+        "other_fa": "۰",
+        "iran_bms": "3",
+        "iran_drones": "0",
+        "targets": "Regional adversaries",
+        "events": "Iran announced new restrictions on Strait of Hormuz transits for vessels associated with Israel; U.S. and Israeli leaders reaffirmed strategic alliance.",
+        "events_fa": "ایران محدودیت‌های جدیدی برای عبور کشتی‌های مرتبط با اسرائیل از تنگه هرمز اعلام کرد؛ رهبران آمریکا و اسرائیل اتحاد استراتژیک را تأیید کردند.",
+        "highlight": false
       }
     ]
   },
@@ -6428,8 +6445,8 @@
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
         "probability": 15,
         "color": "amber",
-        "description": "Ceasefire and diplomatic negotiations leading to conflict resolution.",
-        "description_fa": "آتش‌بس و مذاکرات دیپلماتیک منجر به حل و فصل درگیری.",
+        "description": "Ceasefire agreement reached",
+        "description_fa": "توافق آتش‌بس حاصل شد",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6438,8 +6455,8 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "تغییرات سیاسی در اسرائیل",
-          "فشارهای بین‌المللی"
+          "مذاکرات دیپلماتیک",
+          "فشار بین‌المللی"
         ]
       },
       {
@@ -6448,8 +6465,8 @@
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
         "probability": 45,
         "color": "red",
-        "description": "Continued low-intensity conflict with intermittent escalations.",
-        "description_fa": "ادامه درگیری با شدت کم و تشدیدهای متناوب.",
+        "description": "Continued low-intensity conflict",
+        "description_fa": "ادامه درگیری با شدت کم",
         "drivers": [
           "Gulf-wide Iranian barrage (D15)",
           "Fujairah port fire",
@@ -6458,8 +6475,8 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "حملات موشکی ایران",
-          "تحریم‌های اقتصادی"
+          "حملات متقابل",
+          "عدم توافق"
         ]
       },
       {
@@ -6468,8 +6485,8 @@
         "title_fa": "شکست و فروپاشی نظام",
         "probability": 40,
         "color": "green",
-        "description": "Full-scale military escalation involving multiple regional actors.",
-        "description_fa": "تشدید نظامی تمام‌عیار با مشارکت چندین بازیگر منطقه‌ای.",
+        "description": "Escalation to full-scale war",
+        "description_fa": "تشدید به جنگ تمام‌عیار",
         "drivers": [
           "Basij strikes (regime coercion↓)",
           "Mojtaba authority failure",
@@ -6478,8 +6495,8 @@
           "3.2M displaced"
         ],
         "drivers_fa": [
-          "حملات به کشتی‌رانی",
-          "افزایش تنش‌های مرزی"
+          "حملات گسترده",
+          "شکست مذاکرات"
         ]
       }
     ],
@@ -6980,7 +6997,8 @@
         "8 Dec",
         "9 Dec",
         "10 Dec",
-        "11 Dec"
+        "11 Dec",
+        "12 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -7165,6 +7183,7 @@
         14,
         1,
         10,
+        1,
         1
       ],
       "iran_bms": [
@@ -7350,6 +7369,7 @@
         14,
         0,
         10,
+        3,
         3
       ],
       "iran_drones": [
@@ -7531,6 +7551,7 @@
         2,
         12,
         2,
+        0,
         0,
         0,
         0,
@@ -7767,7 +7788,8 @@
         "8 Dec",
         "9 Dec",
         "10 Dec",
-        "11 Dec"
+        "11 Dec",
+        "12 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -7945,7 +7967,8 @@
         4700,
         4600,
         4600,
-        4623
+        4623,
+        4600
       ],
       "hrana_civilian": [
         133,
@@ -8113,6 +8136,7 @@
         null,
         3100,
         3200,
+        0,
         0,
         0,
         0
@@ -8348,7 +8372,8 @@
         "8 Dec",
         "9 Dec",
         "10 Dec",
-        "11 Dec"
+        "11 Dec",
+        "12 Dec"
       ],
       "daily_bm": [
         200,
@@ -8533,6 +8558,7 @@
         14,
         0,
         10,
+        3,
         3
       ],
       "trendline": [
@@ -8786,7 +8812,8 @@
         "8 Dec",
         "9 Dec",
         "10 Dec",
-        "11 Dec"
+        "11 Dec",
+        "12 Dec"
       ],
       "data": [
         1.5,
@@ -8956,7 +8983,8 @@
         39000000000,
         102,
         38000000000,
-        38000000000
+        38000000000,
+        106000000000
       ]
     },
     "cost_distribution": {
@@ -9217,7 +9245,8 @@
         89.73,
         152.0,
         91.04,
-        91.04
+        91.04,
+        84.77
       ]
     },
     "hormuz_transit": {
@@ -9422,7 +9451,8 @@
         85,
         20,
         85,
-        85
+        85,
+        2
       ]
     },
     "scenario_probabilities": {
