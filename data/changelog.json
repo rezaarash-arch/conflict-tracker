@@ -4591,5 +4591,27 @@
       "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
       "chart us_cost_cumulative.data: appended 1 values"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T06:20:37.971469-05:00",
+    "status": "UPDATED",
+    "summary": "Significant escalation in the Strait of Hormuz with increased attacks on vessels; U.S. and Israeli officials plan high-level meetings; U.S. military leadership faces internal challenges.",
+    "changes": [
+      "meta.last_updated: 2026-12-16 -> 2026-12-17",
+      "meta.update_time: 00:00 EST -> 11:20 EST",
+      "meta.day_number: 290 -> 291",
+      "NEW DAY 291: Iran attacked at least eight vessels in the Persian Gulf and Strait of Hormuz; U...",
+      "scenario A prob: 15% -> 10%",
+      "scenario B prob: 45% -> 50%",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values"
+    ]
   }
 ]

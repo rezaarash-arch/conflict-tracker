@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-16",
-    "update_time": "00:00 EST",
-    "day_number": 290,
+    "last_updated": "2026-12-17",
+    "update_time": "11:20 EST",
+    "day_number": 291,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -4289,6 +4289,23 @@
         "events": "Iran launched 10 ballistic missiles targeting U.S. naval vessels in the Strait of Hormuz; no reported casualties.",
         "events_fa": "ایران ۱۰ موشک بالستیک به سمت ناوهای نیروی دریایی آمریکا در تنگه هرمز شلیک کرد؛ هیچ تلفات گزارش نشده است.",
         "highlight": false
+      },
+      {
+        "day": 291,
+        "date": "17 Dec",
+        "date_fa": "۱۷ دسامبر",
+        "waves": "8",
+        "iran_dead": "100+",
+        "isr_dead": "5",
+        "us_dead": "0",
+        "other": "2",
+        "other_fa": "۲",
+        "iran_bms": "17",
+        "iran_drones": "0",
+        "targets": "8 vessels in the Persian Gulf and Strait of Hormuz",
+        "events": "Iran attacked at least eight vessels in the Persian Gulf and Strait of Hormuz; U.S. Ambassador to Israel Mike Huckabee met with Israeli Prime Minister Gadi Eisenkot; President Trump praised Eisenkot and announced plans to meet next week; Iranian official Mohsen Rezaei issued military orders to break the U.S. naval blockade.",
+        "events_fa": "ایران به حداقل هشت کشتی در خلیج فارس و تنگه هرمز حمله کرد؛ سفیر آمریکا در اسرائیل، مایک هاکبی، با نخست‌وزیر اسرائیل، گادی آیزنکوت، دیدار کرد؛ رئیس‌جمهور ترامپ آیزنکوت را ستود و اعلام کرد که هفته آینده با او دیدار خواهد کرد؛ مقام ایرانی محسن رضایی دستورات نظامی برای شکستن محاصره دریایی آمریکا صادر کرد.",
+        "highlight": true
       }
     ]
   },
@@ -6477,10 +6494,10 @@
         "id": "A",
         "title": "Attritional Stalemate → Negotiated Ceasefire",
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
-        "probability": 15,
+        "probability": 10,
         "color": "amber",
-        "description": "Ceasefire and diplomatic negotiations leading to de-escalation.",
-        "description_fa": "آتش‌بس و مذاکرات دیپلماتیک منجر به کاهش تنش.",
+        "description": "Negotiated settlement leading to ceasefire",
+        "description_fa": "توافق مذاکره‌شده منجر به آتش‌بس",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6489,18 +6506,18 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "افزایش فشار بین‌المللی برای پایان دادن به درگیری",
-          "خستگی طرفین از ادامه جنگ"
+          "افزایش فشار بین‌المللی",
+          "خستگی از جنگ در میان طرفین"
         ]
       },
       {
         "id": "B",
         "title": "Prolonged Multi-Front Regional War",
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
-        "probability": 45,
+        "probability": 50,
         "color": "red",
-        "description": "Continued low-intensity conflict with intermittent engagements.",
-        "description_fa": "ادامه درگیری با شدت کم و درگیری‌های پراکنده.",
+        "description": "Continued low-intensity conflict",
+        "description_fa": "ادامه درگیری با شدت کم",
         "drivers": [
           "Gulf-wide Iranian barrage (D15)",
           "Fujairah port fire",
@@ -6509,7 +6526,7 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "عدم تمایل طرفین به مصالحه",
+          "عدم تمایل به مصالحه",
           "حفظ وضعیت موجود"
         ]
       },
@@ -6519,8 +6536,8 @@
         "title_fa": "شکست و فروپاشی نظام",
         "probability": 40,
         "color": "green",
-        "description": "Escalation into full-scale regional conflict.",
-        "description_fa": "تشدید به درگیری تمام‌عیار منطقه‌ای.",
+        "description": "Escalation to full-scale war",
+        "description_fa": "تشدید به جنگ تمام‌عیار",
         "drivers": [
           "Basij strikes (regime coercion↓)",
           "Mojtaba authority failure",
@@ -7034,7 +7051,8 @@
         "11 Dec",
         "12 Dec",
         "13 Dec",
-        "15 Dec"
+        "15 Dec",
+        "17 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -7222,7 +7240,8 @@
         1,
         1,
         3,
-        1
+        1,
+        8
       ],
       "iran_bms": [
         200,
@@ -7410,7 +7429,8 @@
         3,
         3,
         5,
-        10
+        10,
+        17
       ],
       "iran_drones": [
         500,
@@ -7597,6 +7617,7 @@
         0,
         0,
         2,
+        0,
         0
       ]
     },
@@ -7833,7 +7854,8 @@
         "11 Dec",
         "12 Dec",
         "13 Dec",
-        "15 Dec"
+        "15 Dec",
+        "17 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -8014,7 +8036,8 @@
         4623,
         4600,
         4700,
-        4610
+        4610,
+        7200
       ],
       "hrana_civilian": [
         133,
@@ -8187,7 +8210,8 @@
         0,
         0,
         null,
-        0
+        0,
+        null
       ]
     },
     "bm_degradation": {
@@ -8423,7 +8447,8 @@
         "11 Dec",
         "12 Dec",
         "13 Dec",
-        "15 Dec"
+        "15 Dec",
+        "17 Dec"
       ],
       "daily_bm": [
         200,
@@ -8611,7 +8636,8 @@
         3,
         3,
         5,
-        10
+        10,
+        17
       ],
       "trendline": [
         200,
@@ -8867,7 +8893,8 @@
         "11 Dec",
         "12 Dec",
         "13 Dec",
-        "15 Dec"
+        "15 Dec",
+        "17 Dec"
       ],
       "data": [
         1.5,
@@ -9040,7 +9067,8 @@
         38000000000,
         106000000000,
         null,
-        109000000000
+        109000000000,
+        null
       ]
     },
     "cost_distribution": {
@@ -9304,7 +9332,8 @@
         91.04,
         84.77,
         155.0,
-        84.05
+        84.05,
+        85.44
       ]
     },
     "hormuz_transit": {
@@ -9512,7 +9541,8 @@
         85,
         2,
         75,
-        20
+        20,
+        75
       ]
     },
     "scenario_probabilities": {
@@ -9527,8 +9557,8 @@
         "ج: فروپاشی نظام"
       ],
       "data": [
-        15,
-        45,
+        10,
+        50,
         40
       ],
       "colors": [
