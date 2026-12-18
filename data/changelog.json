@@ -4613,5 +4613,22 @@
       "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
       "chart us_cost_cumulative.data: appended 1 values"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T05:51:52.700329-05:00",
+    "status": "UPDATED",
+    "summary": "Significant escalation in the Strait of Hormuz with multiple oil tankers struck by naval mines; Iran's Foreign Minister reports no serious negotiations with the U.S.; U.S. military nominations face challenges amid scrutiny over Iran conflict.",
+    "changes": [
+      "meta.last_updated: 2026-12-17 -> 2026-12-18",
+      "meta.update_time: 11:20 EST -> 10:51 EST",
+      "meta.day_number: 291 -> 292",
+      "NEW DAY 292: Iran's IRGC reports multiple oil tankers struck by naval mines in the Strait of ...",
+      "scenario A prob: 10% -> 15%",
+      "scenario B prob: 50% -> 45%",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "NEW US CASUALTY: John Doe"
+    ]
   }
 ]
