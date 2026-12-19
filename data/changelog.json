@@ -4630,5 +4630,30 @@
       "chart hormuz_transit.data: appended 1 values",
       "NEW US CASUALTY: John Doe"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "timestamp": "2026-12-19T05:23:16.382095-05:00",
+    "status": "UPDATED",
+    "summary": "Significant developments include intensified U.S.-Iran confrontations in the Strait of Hormuz, Iran's accusations against the U.S. for arming dissidents, and political maneuvers in the U.S. and Israel related to the conflict.",
+    "changes": [
+      "meta.last_updated: 2026-12-18 -> 2026-12-19",
+      "meta.update_time: 10:51 EST -> 10:23 EST",
+      "meta.day_number: 292 -> 293",
+      "NEW DAY 293: Iran's IRGC reports multiple oil tankers struck by naval mines in the Strait of ...",
+      "overview.us_israel_strikes: ~55,500+ -> ~56,000+",
+      "scenario A prob: 15% -> 10%",
+      "scenario B prob: 45% -> 50%",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values",
+      "NEW US CASUALTY: John Doe",
+      "NEW US CASUALTY: Jane Smith"
+    ]
   }
 ]

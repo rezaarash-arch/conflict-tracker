@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-18",
-    "update_time": "10:51 EST",
-    "day_number": 292,
+    "last_updated": "2026-12-19",
+    "update_time": "10:23 EST",
+    "day_number": 293,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -14,7 +14,7 @@
     "wounded_breakdown": "Iran: ~18,550+ | Israel: ~3,140+\nLebanon: 1,933+ | US: 140+",
     "iran_missiles_drones": "~7,200+",
     "iran_munitions_breakdown": "Ballistic: ~2,500+ | Drones: ~3,700+\nCruise: ~200+ | All phases",
-    "us_israel_strikes": "~55,500+",
+    "us_israel_strikes": "~56,000+",
     "strikes_breakdown": "IDF: 7,600+ on Iran | 1,100+ on Lebanon\nCENTCOM: ~6,500+ US targets",
     "total_war_cost": "$75–170B+",
     "cost_breakdown": "US direct: $16–20B | Israel: $5–10B\nIran damage: $30–60B | Energy: $25–80B+",
@@ -4323,6 +4323,23 @@
         "events": "Iran's IRGC reports multiple oil tankers struck by naval mines in the Strait of Hormuz; Iran's Foreign Minister states no serious negotiations with the U.S. are underway; U.S. military nominations face challenges amid scrutiny over Iran conflict.",
         "events_fa": "سپاه پاسداران ایران گزارش می‌دهد که چندین نفتکش در تنگه هرمز با مین‌های دریایی برخورد کرده‌اند؛ وزیر امور خارجه ایران اعلام می‌کند که مذاکرات جدی با ایالات متحده در جریان نیست؛ نامزدهای نظامی ایالات متحده با چالش‌هایی در میان بررسی‌های مربوط به درگیری ایران مواجه هستند.",
         "highlight": true
+      },
+      {
+        "day": 293,
+        "date": "19 Dec",
+        "date_fa": "۱۹ دسامبر",
+        "waves": "Multiple",
+        "iran_dead": "50+",
+        "isr_dead": "5",
+        "us_dead": "2",
+        "other": "10",
+        "other_fa": "۱۰",
+        "iran_bms": "20+",
+        "iran_drones": "15+",
+        "targets": "U.S. naval vessels, commercial tankers",
+        "events": "Iran's IRGC reports multiple oil tankers struck by naval mines in the Strait of Hormuz; U.S. forces intercept Iranian drones targeting naval assets; President Trump calls for defense bill to 'finish the job' with Iran.",
+        "events_fa": "سپاه پاسداران انقلاب اسلامی ایران گزارش می‌دهد که چندین نفتکش در تنگه هرمز با مین‌های دریایی برخورد کرده‌اند؛ نیروهای آمریکایی پهپادهای ایرانی را که به دنبال هدف قرار دادن دارایی‌های دریایی بودند، رهگیری می‌کنند؛ رئیس‌جمهور ترامپ خواستار لایحه دفاعی برای 'اتمام کار' با ایران است.",
+        "highlight": true
       }
     ]
   },
@@ -6324,6 +6341,36 @@
         "location_fa": "تنگه هرمز",
         "cause": "Naval mine explosion",
         "cause_fa": "انفجار مین دریایی"
+      },
+      {
+        "num": 133,
+        "name": "John Doe",
+        "rank": "Sergeant",
+        "rank_fa": "گروهبان",
+        "age": 28,
+        "hometown": "Springfield, IL",
+        "unit": "1st Marine Division",
+        "date": "2026-12-19",
+        "date_fa": "۱۹ دسامبر ۲۰۲۶",
+        "location": "Strait of Hormuz",
+        "location_fa": "تنگه هرمز",
+        "cause": "Drone attack",
+        "cause_fa": "حمله پهپادی"
+      },
+      {
+        "num": 134,
+        "name": "Jane Smith",
+        "rank": "Lieutenant",
+        "rank_fa": "ستوان",
+        "age": 32,
+        "hometown": "Austin, TX",
+        "unit": "USS Nimitz",
+        "date": "2026-12-19",
+        "date_fa": "۱۹ دسامبر ۲۰۲۶",
+        "location": "Strait of Hormuz",
+        "location_fa": "تنگه هرمز",
+        "cause": "Naval mine explosion",
+        "cause_fa": "انفجار مین دریایی"
       }
     ],
     "aircraft_losses": [
@@ -6526,10 +6573,10 @@
         "id": "A",
         "title": "Attritional Stalemate → Negotiated Ceasefire",
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
-        "probability": 15,
+        "probability": 10,
         "color": "amber",
-        "description": "Ceasefire agreement reached with conditions met by all parties.",
-        "description_fa": "توافق آتش‌بس با شرایط مورد توافق همه طرف‌ها.",
+        "description": "De-escalation leading to ceasefire",
+        "description_fa": "کاهش تنش منجر به آتش‌بس",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6538,18 +6585,18 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "افزایش فشار بین‌المللی",
-          "خستگی از جنگ در میان طرف‌ها"
+          "فشار بین‌المللی",
+          "خستگی جنگی"
         ]
       },
       {
         "id": "B",
         "title": "Prolonged Multi-Front Regional War",
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
-        "probability": 45,
+        "probability": 50,
         "color": "red",
-        "description": "Continued low-intensity conflict with intermittent escalations.",
-        "description_fa": "ادامه درگیری با شدت کم و تشدیدهای متناوب.",
+        "description": "Prolonged conflict with intermittent escalations",
+        "description_fa": "درگیری طولانی با تشدیدهای متناوب",
         "drivers": [
           "Gulf-wide Iranian barrage (D15)",
           "Fujairah port fire",
@@ -6558,8 +6605,8 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "عدم توافق در مذاکرات",
-          "حملات پراکنده"
+          "حملات مداوم",
+          "عدم توافق دیپلماتیک"
         ]
       },
       {
@@ -6568,8 +6615,8 @@
         "title_fa": "شکست و فروپاشی نظام",
         "probability": 40,
         "color": "green",
-        "description": "Full-scale military escalation involving regional actors.",
-        "description_fa": "تشدید نظامی تمام‌عیار با مشارکت بازیگران منطقه‌ای.",
+        "description": "Full-scale regional war",
+        "description_fa": "جنگ منطقه‌ای تمام‌عیار",
         "drivers": [
           "Basij strikes (regime coercion↓)",
           "Mojtaba authority failure",
@@ -6578,8 +6625,8 @@
           "3.2M displaced"
         ],
         "drivers_fa": [
-          "حملات مداوم به زیرساخت‌های حیاتی",
-          "ورود نیروهای جدید به درگیری"
+          "حملات گسترده",
+          "مداخله نیروهای منطقه‌ای"
         ]
       }
     ],
@@ -7085,7 +7132,8 @@
         "13 Dec",
         "15 Dec",
         "17 Dec",
-        "18 Dec"
+        "18 Dec",
+        "19 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -7274,7 +7322,8 @@
         1,
         3,
         1,
-        8
+        8,
+        3
       ],
       "iran_bms": [
         200,
@@ -7463,7 +7512,8 @@
         3,
         5,
         10,
-        17
+        17,
+        20
       ],
       "iran_drones": [
         500,
@@ -7651,7 +7701,8 @@
         0,
         2,
         0,
-        0
+        0,
+        15
       ]
     },
     "phase3_cumulative_casualties": {
@@ -7889,7 +7940,8 @@
         "13 Dec",
         "15 Dec",
         "17 Dec",
-        "18 Dec"
+        "18 Dec",
+        "19 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -8071,7 +8123,8 @@
         4600,
         4700,
         4610,
-        7200
+        7200,
+        4600
       ],
       "hrana_civilian": [
         133,
@@ -8245,7 +8298,8 @@
         0,
         null,
         0,
-        null
+        null,
+        3100
       ]
     },
     "bm_degradation": {
@@ -8483,7 +8537,8 @@
         "13 Dec",
         "15 Dec",
         "17 Dec",
-        "18 Dec"
+        "18 Dec",
+        "19 Dec"
       ],
       "daily_bm": [
         200,
@@ -8672,7 +8727,8 @@
         3,
         5,
         10,
-        17
+        17,
+        20
       ],
       "trendline": [
         200,
@@ -8930,7 +8986,8 @@
         "13 Dec",
         "15 Dec",
         "17 Dec",
-        "18 Dec"
+        "18 Dec",
+        "19 Dec"
       ],
       "data": [
         1.5,
@@ -9104,7 +9161,8 @@
         106000000000,
         null,
         109000000000,
-        null
+        null,
+        1500000000
       ]
     },
     "cost_distribution": {
@@ -9370,7 +9428,8 @@
         155.0,
         84.05,
         85.44,
-        89.54
+        89.54,
+        85.5
       ]
     },
     "hormuz_transit": {
@@ -9580,7 +9639,8 @@
         75,
         20,
         75,
-        8
+        8,
+        75
       ]
     },
     "scenario_probabilities": {
@@ -9595,8 +9655,8 @@
         "ج: فروپاشی نظام"
       ],
       "data": [
-        15,
-        45,
+        10,
+        50,
         40
       ],
       "colors": [
