@@ -4655,5 +4655,28 @@
       "NEW US CASUALTY: John Doe",
       "NEW US CASUALTY: Jane Smith"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22T07:16:42.870651-05:00",
+    "status": "UPDATED",
+    "summary": "Significant political developments and military actions have occurred since the last update, including high-level meetings, claims of planned strikes, and ongoing regional tensions.",
+    "changes": [
+      "meta.last_updated: 2026-12-21 -> 2026-12-22",
+      "meta.update_time: 00:00 EST -> 12:16 EST",
+      "meta.day_number: 293 -> 294",
+      "NEW DAY 294: Iran's IRGC releases footage of mine-laying in the Strait of Hormuz; Former Isra...",
+      "overview.us_israel_strikes: ~56,000+ -> ~56,500+",
+      "scenario A prob: 10% -> 15%",
+      "scenario B prob: 50% -> 45%",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values"
+    ]
   }
 ]
