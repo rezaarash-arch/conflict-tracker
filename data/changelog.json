@@ -4678,5 +4678,19 @@
       "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
       "chart us_cost_cumulative.data: appended 1 values"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T06:54:51.148573-05:00",
+    "status": "UPDATED",
+    "summary": "Updated latest events and scenario probabilities based on recent developments.",
+    "changes": [
+      "meta.last_updated: 2026-12-22 -> 2026-12-23",
+      "meta.update_time: 12:16 EST -> 11:54 EST",
+      "meta.day_number: 294 -> 295",
+      "NEW DAY 295: President Trump and Israeli Prime Minister Eisenkot announce no immediate plans ...",
+      "scenario A prob: 15% -> 10%",
+      "scenario B prob: 45% -> 50%"
+    ]
   }
 ]
