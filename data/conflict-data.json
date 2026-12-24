@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-23",
-    "update_time": "11:54 EST",
-    "day_number": 295,
+    "last_updated": "2026-12-24",
+    "update_time": "12:00 EST",
+    "day_number": 296,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -14,7 +14,7 @@
     "wounded_breakdown": "Iran: ~18,550+ | Israel: ~3,140+\nLebanon: 1,933+ | US: 140+",
     "iran_missiles_drones": "~7,200+",
     "iran_munitions_breakdown": "Ballistic: ~2,500+ | Drones: ~3,700+\nCruise: ~200+ | All phases",
-    "us_israel_strikes": "~56,500+",
+    "us_israel_strikes": "~56,550+",
     "strikes_breakdown": "IDF: 7,600+ on Iran | 1,100+ on Lebanon\nCENTCOM: ~6,500+ US targets",
     "total_war_cost": "$75–170B+",
     "cost_breakdown": "US direct: $16–20B | Israel: $5–10B\nIran damage: $30–60B | Energy: $25–80B+",
@@ -4374,6 +4374,23 @@
         "events": "President Trump and Israeli Prime Minister Eisenkot announce no immediate plans for further military action against Iran; Senate Democrats plan oversight hearings on the Iran conflict.",
         "events_fa": "رئیس‌جمهور ترامپ و نخست‌وزیر اسرائیل آیزنکوت اعلام کردند که برنامه‌ای فوری برای اقدام نظامی بیشتر علیه ایران ندارند؛ دموکرات‌های سنا برنامه‌ریزی جلسات نظارتی درباره درگیری ایران را دارند.",
         "highlight": false
+      },
+      {
+        "day": 296,
+        "date": "24 Dec",
+        "date_fa": "۲۴ دسامبر",
+        "waves": "1",
+        "iran_dead": "0",
+        "isr_dead": "2",
+        "us_dead": "0",
+        "other": "0",
+        "other_fa": "۰",
+        "iran_bms": "0",
+        "iran_drones": "3",
+        "targets": "Saudi refinery, power station",
+        "events": "Israeli airstrike in Gaza kills two civilians; Houthi rebels claim attacks on Saudi targets; Trump and Eisenkot discuss Iran strategy.",
+        "events_fa": "حمله هوایی اسرائیل در غزه دو غیرنظامی را کشت؛ شورشیان حوثی حملاتی به اهداف سعودی ادعا کردند؛ ترامپ و آیزنکوت درباره استراتژی ایران بحث کردند.",
+        "highlight": false
       }
     ]
   },
@@ -6607,10 +6624,10 @@
         "id": "A",
         "title": "Attritional Stalemate → Negotiated Ceasefire",
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
-        "probability": 10,
+        "probability": 15,
         "color": "amber",
-        "description": "Ceasefire and diplomatic negotiations leading to de-escalation.",
-        "description_fa": "آتش‌بس و مذاکرات دیپلماتیک منجر به کاهش تنش.",
+        "description": "Renewed major combat operations against Iran.",
+        "description_fa": "عملیات جنگی عمده جدید علیه ایران.",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6619,18 +6636,18 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "اعلام عدم برنامه فوری برای اقدام نظامی توسط ترامپ و آیزنکوت",
-          "برنامه‌ریزی جلسات نظارتی توسط دموکرات‌های سنا"
+          "اظهارات ترامپ درباره احتمال از سرگیری عملیات",
+          "حملات اخیر حوثی‌ها به اهداف سعودی"
         ]
       },
       {
         "id": "B",
         "title": "Prolonged Multi-Front Regional War",
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
-        "probability": 50,
+        "probability": 45,
         "color": "red",
-        "description": "Continued low-intensity conflict with sporadic engagements.",
-        "description_fa": "ادامه درگیری با شدت کم و درگیری‌های پراکنده.",
+        "description": "Continued limited engagements and strategic pressure.",
+        "description_fa": "ادامه درگیری‌های محدود و فشار استراتژیک.",
         "drivers": [
           "Gulf-wide Iranian barrage (D15)",
           "Fujairah port fire",
@@ -6639,8 +6656,8 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "عدم توافق بر سر اقدامات نظامی بیشتر",
-          "ادامه تنش‌های منطقه‌ای"
+          "حمله هوایی اسرائیل در غزه",
+          "ادامه حملات حوثی‌ها"
         ]
       },
       {
@@ -6649,8 +6666,8 @@
         "title_fa": "شکست و فروپاشی نظام",
         "probability": 40,
         "color": "green",
-        "description": "Escalation into full-scale military operations.",
-        "description_fa": "تشدید به عملیات نظامی تمام‌عیار.",
+        "description": "Diplomatic efforts leading to de-escalation.",
+        "description_fa": "تلاش‌های دیپلماتیک منجر به کاهش تنش.",
         "drivers": [
           "Basij strikes (regime coercion↓)",
           "Mojtaba authority failure",
@@ -6659,8 +6676,8 @@
           "3.2M displaced"
         ],
         "drivers_fa": [
-          "فشارهای داخلی برای اقدام نظامی",
-          "تحریکات بیشتر از سوی ایران"
+          "دیدار ترامپ و آیزنکوت",
+          "بحث‌های استراتژیک درباره ایران"
         ]
       }
     ],
@@ -7169,7 +7186,8 @@
         "18 Dec",
         "19 Dec",
         "22 Dec",
-        "23 Dec"
+        "23 Dec",
+        "24 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -7360,7 +7378,8 @@
         1,
         8,
         3,
-        null
+        null,
+        1
       ],
       "iran_bms": [
         200,
@@ -7551,7 +7570,8 @@
         10,
         17,
         20,
-        null
+        null,
+        0
       ],
       "iran_drones": [
         500,
@@ -7741,7 +7761,8 @@
         0,
         0,
         15,
-        null
+        null,
+        3
       ]
     },
     "phase3_cumulative_casualties": {
@@ -7982,7 +8003,8 @@
         "18 Dec",
         "19 Dec",
         "22 Dec",
-        "23 Dec"
+        "23 Dec",
+        "24 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -8166,6 +8188,7 @@
         4610,
         7200,
         4600,
+        null,
         null
       ],
       "hrana_civilian": [
@@ -8342,6 +8365,7 @@
         0,
         null,
         3100,
+        null,
         null
       ]
     },
@@ -8583,7 +8607,8 @@
         "18 Dec",
         "19 Dec",
         "22 Dec",
-        "23 Dec"
+        "23 Dec",
+        "24 Dec"
       ],
       "daily_bm": [
         200,
@@ -8774,7 +8799,8 @@
         10,
         17,
         20,
-        null
+        null,
+        0
       ],
       "trendline": [
         200,
@@ -9035,7 +9061,8 @@
         "18 Dec",
         "19 Dec",
         "22 Dec",
-        "23 Dec"
+        "23 Dec",
+        "24 Dec"
       ],
       "data": [
         1.5,
@@ -9211,6 +9238,7 @@
         109000000000,
         null,
         1500000000,
+        null,
         null
       ]
     },
@@ -9479,7 +9507,8 @@
         85.44,
         89.54,
         85.5,
-        90.69
+        90.69,
+        85.5
       ]
     },
     "hormuz_transit": {
@@ -9691,6 +9720,7 @@
         75,
         8,
         75,
+        null,
         null
       ]
     },
@@ -9706,8 +9736,8 @@
         "ج: فروپاشی نظام"
       ],
       "data": [
-        10,
-        50,
+        15,
+        45,
         40
       ],
       "colors": [
