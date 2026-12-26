@@ -4739,5 +4739,19 @@
       "chart us_cost_cumulative.data: appended 1 values",
       "NEW US CASUALTY: John Doe"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T06:20:50.577004-05:00",
+    "status": "UPDATED",
+    "summary": "Significant developments include Israeli airstrikes in Gaza resulting in casualties, an Iran-backed militia's claim of targeting a U.S. base in Kuwait, and statements from U.S. and Iranian officials regarding military actions and ceasefire negotiations.",
+    "changes": [
+      "meta.last_updated: 2026-12-25 -> 2026-12-26",
+      "meta.update_time: 11:51 EST -> 11:20 EST",
+      "meta.day_number: 297 -> 298",
+      "NEW DAY 298: Israeli airstrikes in Gaza; Iran-backed militia claims drone attack on U.S. base...",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values"
+    ]
   }
 ]
