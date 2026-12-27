@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-26",
-    "update_time": "11:20 EST",
-    "day_number": 298,
+    "last_updated": "2026-12-27",
+    "update_time": "11:29 EST",
+    "day_number": 299,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -14,7 +14,7 @@
     "wounded_breakdown": "Iran: ~18,550+ | Israel: ~3,140+\nLebanon: 1,933+ | US: 140+",
     "iran_missiles_drones": "~7,200+",
     "iran_munitions_breakdown": "Ballistic: ~2,500+ | Drones: ~3,700+\nCruise: ~200+ | All phases",
-    "us_israel_strikes": "~56,600+",
+    "us_israel_strikes": "~56,601+",
     "strikes_breakdown": "IDF: 7,600+ on Iran | 1,100+ on Lebanon\nCENTCOM: ~6,500+ US targets",
     "total_war_cost": "$75–170B+",
     "cost_breakdown": "US direct: $16–20B | Israel: $5–10B\nIran damage: $30–60B | Energy: $25–80B+",
@@ -4425,6 +4425,23 @@
         "events": "Israeli airstrikes in Gaza; Iran-backed militia claims drone attack on U.S. base in Kuwait.",
         "events_fa": "حملات هوایی اسرائیل در غزه؛ ادعای حمله پهپادی شبه‌نظامیان مورد حمایت ایران به پایگاه آمریکایی در کویت.",
         "highlight": false
+      },
+      {
+        "day": 299,
+        "date": "27 Dec",
+        "date_fa": "۲۷ دسامبر",
+        "waves": "1",
+        "iran_dead": "3",
+        "isr_dead": "0",
+        "us_dead": "0",
+        "other": "1",
+        "other_fa": "۱",
+        "iran_bms": "0",
+        "iran_drones": "0",
+        "targets": "1",
+        "events": "Israeli airstrike near Beirut kills Hezbollah's chief of staff; U.S. and Israel have no immediate plans for new military action against Iran.",
+        "events_fa": "حمله هوایی اسرائیل در نزدیکی بیروت منجر به کشته شدن رئیس ستاد حزب‌الله شد؛ ایالات متحده و اسرائیل برنامه فوری برای اقدام نظامی جدید علیه ایران ندارند.",
+        "highlight": true
       }
     ]
   },
@@ -6675,8 +6692,8 @@
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
         "probability": 10,
         "color": "amber",
-        "description": "Ceasefire negotiations lead to de-escalation.",
-        "description_fa": "مذاکرات آتش‌بس منجر به کاهش تنش می‌شود.",
+        "description": "Ceasefire holds with minor skirmishes",
+        "description_fa": "آتش‌بس برقرار است با درگیری‌های جزئی",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6685,7 +6702,7 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "مذاکرات دیپلماتیک",
+          "توافقات دیپلماتیک",
           "فشار بین‌المللی"
         ]
       },
@@ -6695,8 +6712,8 @@
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
         "probability": 50,
         "color": "red",
-        "description": "Continued low-intensity conflict with sporadic engagements.",
-        "description_fa": "ادامه درگیری با شدت کم و درگیری‌های پراکنده.",
+        "description": "Continued low-intensity conflict",
+        "description_fa": "ادامه درگیری با شدت کم",
         "drivers": [
           "Gulf-wide Iranian barrage (D15)",
           "Fujairah port fire",
@@ -6705,8 +6722,8 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "حملات متقابل",
-          "عدم توافق در مذاکرات"
+          "حملات پراکنده",
+          "تنش‌های منطقه‌ای"
         ]
       },
       {
@@ -6715,8 +6732,8 @@
         "title_fa": "شکست و فروپاشی نظام",
         "probability": 40,
         "color": "green",
-        "description": "Escalation into full-scale regional conflict.",
-        "description_fa": "تشدید به درگیری منطقه‌ای تمام‌عیار.",
+        "description": "Escalation to full-scale war",
+        "description_fa": "تشدید به جنگ تمام‌عیار",
         "drivers": [
           "Basij strikes (regime coercion↓)",
           "Mojtaba authority failure",
@@ -6726,7 +6743,7 @@
         ],
         "drivers_fa": [
           "حملات گسترده",
-          "مداخله نیروهای جدید"
+          "شکست مذاکرات"
         ]
       }
     ],
@@ -7238,7 +7255,8 @@
         "23 Dec",
         "24 Dec",
         "25 Dec",
-        "26 Dec"
+        "26 Dec",
+        "27 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -7432,6 +7450,7 @@
         null,
         1,
         2,
+        1,
         1
       ],
       "iran_bms": [
@@ -7625,7 +7644,8 @@
         20,
         null,
         0,
-        20
+        20,
+        0
       ],
       "iran_drones": [
         500,
@@ -7818,7 +7838,8 @@
         null,
         3,
         5,
-        1
+        1,
+        0
       ]
     },
     "phase3_cumulative_casualties": {
@@ -8062,7 +8083,8 @@
         "23 Dec",
         "24 Dec",
         "25 Dec",
-        "26 Dec"
+        "26 Dec",
+        "27 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -8248,7 +8270,8 @@
         4600,
         null,
         null,
-        4650
+        4650,
+        4603
       ],
       "hrana_civilian": [
         133,
@@ -8670,7 +8693,8 @@
         "23 Dec",
         "24 Dec",
         "25 Dec",
-        "26 Dec"
+        "26 Dec",
+        "27 Dec"
       ],
       "daily_bm": [
         200,
@@ -8863,7 +8887,8 @@
         20,
         null,
         0,
-        20
+        20,
+        0
       ],
       "trendline": [
         200,
@@ -9127,7 +9152,8 @@
         "23 Dec",
         "24 Dec",
         "25 Dec",
-        "26 Dec"
+        "26 Dec",
+        "27 Dec"
       ],
       "data": [
         1.5,

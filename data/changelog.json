@@ -4753,5 +4753,22 @@
       "chart phase3_daily_timeline.iran_drones: appended 1 values",
       "chart phase3_daily_timeline.us_israel_waves: appended 1 values"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "timestamp": "2026-12-27T06:29:45.298519-05:00",
+    "status": "UPDATED",
+    "summary": "Israeli airstrike near Beirut kills Hezbollah's chief of staff; U.S. and Israel have no immediate plans for new military action against Iran.",
+    "changes": [
+      "meta.last_updated: 2026-12-26 -> 2026-12-27",
+      "meta.update_time: 11:20 EST -> 11:29 EST",
+      "meta.day_number: 298 -> 299",
+      "NEW DAY 299: Israeli airstrike near Beirut kills Hezbollah's chief of staff; U.S. and Israel ...",
+      "overview.us_israel_strikes: ~56,600+ -> ~56,601+",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values"
+    ]
   }
 ]
