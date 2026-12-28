@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-27",
-    "update_time": "11:29 EST",
-    "day_number": 299,
+    "last_updated": "2026-12-28",
+    "update_time": "13:46 EST",
+    "day_number": 300,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -4442,6 +4442,23 @@
         "events": "Israeli airstrike near Beirut kills Hezbollah's chief of staff; U.S. and Israel have no immediate plans for new military action against Iran.",
         "events_fa": "حمله هوایی اسرائیل در نزدیکی بیروت منجر به کشته شدن رئیس ستاد حزب‌الله شد؛ ایالات متحده و اسرائیل برنامه فوری برای اقدام نظامی جدید علیه ایران ندارند.",
         "highlight": true
+      },
+      {
+        "day": 300,
+        "date": "28 Dec",
+        "date_fa": "۲۸ دسامبر",
+        "waves": "0",
+        "iran_dead": "0",
+        "isr_dead": "0",
+        "us_dead": "0",
+        "other": "0",
+        "other_fa": "۰",
+        "iran_bms": "0",
+        "iran_drones": "0",
+        "targets": "0",
+        "events": "U.S. officials propose direct talks with Iran; Israeli airstrikes in Lebanon; U.S. airstrikes on Cuba.",
+        "events_fa": "مقامات آمریکایی پیشنهاد مذاکرات مستقیم با ایران را مطرح کردند؛ حملات هوایی اسرائیل در لبنان؛ حملات هوایی آمریکا به کوبا.",
+        "highlight": false
       }
     ]
   },
@@ -6692,8 +6709,8 @@
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
         "probability": 10,
         "color": "amber",
-        "description": "Ceasefire holds with minor skirmishes",
-        "description_fa": "آتش‌بس برقرار است با درگیری‌های جزئی",
+        "description": "Scenario A description remains unchanged.",
+        "description_fa": "توضیحات سناریو A بدون تغییر باقی می‌ماند.",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6702,8 +6719,8 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "توافقات دیپلماتیک",
-          "فشار بین‌المللی"
+          "عامل ۱",
+          "عامل ۲"
         ]
       },
       {
@@ -6712,8 +6729,8 @@
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
         "probability": 50,
         "color": "red",
-        "description": "Continued low-intensity conflict",
-        "description_fa": "ادامه درگیری با شدت کم",
+        "description": "Scenario B description remains unchanged.",
+        "description_fa": "توضیحات سناریو B بدون تغییر باقی می‌ماند.",
         "drivers": [
           "Gulf-wide Iranian barrage (D15)",
           "Fujairah port fire",
@@ -6722,8 +6739,8 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "حملات پراکنده",
-          "تنش‌های منطقه‌ای"
+          "عامل ۱",
+          "عامل ۲"
         ]
       },
       {
@@ -6732,8 +6749,8 @@
         "title_fa": "شکست و فروپاشی نظام",
         "probability": 40,
         "color": "green",
-        "description": "Escalation to full-scale war",
-        "description_fa": "تشدید به جنگ تمام‌عیار",
+        "description": "Scenario C description remains unchanged.",
+        "description_fa": "توضیحات سناریو C بدون تغییر باقی می‌ماند.",
         "drivers": [
           "Basij strikes (regime coercion↓)",
           "Mojtaba authority failure",
@@ -6742,8 +6759,8 @@
           "3.2M displaced"
         ],
         "drivers_fa": [
-          "حملات گسترده",
-          "شکست مذاکرات"
+          "عامل ۱",
+          "عامل ۲"
         ]
       }
     ],
@@ -7256,7 +7273,8 @@
         "24 Dec",
         "25 Dec",
         "26 Dec",
-        "27 Dec"
+        "27 Dec",
+        "28 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -8084,7 +8102,8 @@
         "24 Dec",
         "25 Dec",
         "26 Dec",
-        "27 Dec"
+        "27 Dec",
+        "28 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -8694,7 +8713,8 @@
         "24 Dec",
         "25 Dec",
         "26 Dec",
-        "27 Dec"
+        "27 Dec",
+        "28 Dec"
       ],
       "daily_bm": [
         200,
@@ -9153,7 +9173,8 @@
         "24 Dec",
         "25 Dec",
         "26 Dec",
-        "27 Dec"
+        "27 Dec",
+        "28 Dec"
       ],
       "data": [
         1.5,
