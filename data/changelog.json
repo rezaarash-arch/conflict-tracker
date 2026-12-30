@@ -4782,5 +4782,28 @@
       "meta.day_number: 299 -> 300",
       "NEW DAY 300: U.S. officials propose direct talks with Iran; Israeli airstrikes in Lebanon; U...."
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "timestamp": "2026-12-30T07:24:18.244112-05:00",
+    "status": "UPDATED",
+    "summary": "Recent developments include high-level US-Israel discussions on Iran, maritime attacks near the UAE and Saudi Arabia, and Israeli airstrikes in Lebanon resulting in Hezbollah casualties.",
+    "changes": [
+      "meta.last_updated: 2026-12-29 -> 2026-12-30",
+      "meta.update_time: 00:00 EST -> 12:24 EST",
+      "meta.day_number: 300 -> 301",
+      "NEW DAY 301: Israeli airstrikes in Lebanon; maritime attacks near UAE and Saudi Arabia; US-Is...",
+      "overview.us_israel_strikes: ~56,601+ -> ~56,700+",
+      "scenario A prob: 10% -> 15%",
+      "scenario B prob: 50% -> 45%",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values"
+    ]
   }
 ]
