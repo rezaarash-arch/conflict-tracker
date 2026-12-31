@@ -4805,5 +4805,28 @@
       "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
       "chart us_cost_cumulative.data: appended 1 values"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T07:46:53.059353-05:00",
+    "status": "UPDATED",
+    "summary": "Significant developments include potential U.S. military action against Iran, increased maritime incidents in the Strait of Hormuz, and political unrest in Israel.",
+    "changes": [
+      "meta.last_updated: 2026-12-30 -> 2026-12-31",
+      "meta.update_time: 12:24 EST -> 12:46 EST",
+      "meta.day_number: 301 -> 302",
+      "NEW DAY 302: Iranian attacks on shipping vessels; Israeli airstrikes in Gaza and Lebanon; U.S...",
+      "overview.us_israel_strikes: ~56,700+ -> ~56,800+",
+      "scenario A prob: 15% -> 20%",
+      "scenario B prob: 45% -> 40%",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values"
+    ]
   }
 ]

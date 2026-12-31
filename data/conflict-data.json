@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-30",
-    "update_time": "12:24 EST",
-    "day_number": 301,
+    "last_updated": "2026-12-31",
+    "update_time": "12:46 EST",
+    "day_number": 302,
     "conflict_start": "2026-02-28",
     "sources": "CENTCOM, IDF, HRANA, Hengaw, ACLED, CSIS, FDD, IISS, Alma Center, Critical Threats, WarCosts.org | Al Jazeera, Reuters, AP, Bloomberg, NPR, BBC, WaPo, NYT, FT, CNN, Military Times, Time, CBS, CNBC, NBC, France 24, The National | Pentagon, IEA, Kpler, Stars and Stripes, Air & Space Forces",
     "sources_fa": "سنتکام، ارتش اسرائیل، هرانا، هنگاو، ACLED، CSIS، FDD، IISS، مرکز آلما، تهدیدات بحرانی، WarCosts.org | الجزیره، رویترز، آسوشیتدپرس، بلومبرگ، NPR، بی‌بی‌سی، واشنگتن‌پست، نیویورک‌تایمز، فایننشال‌تایمز، سی‌ان‌ان، میلیتری‌تایمز، تایم، سی‌بی‌اس، CNBC، NBC، فرانس ۲۴، دِ نشنال | پنتاگون، آژانس بین‌المللی انرژی، کپلر، استارز اند استرایپس، نیروی هوایی و فضایی"
@@ -14,7 +14,7 @@
     "wounded_breakdown": "Iran: ~18,550+ | Israel: ~3,140+\nLebanon: 1,933+ | US: 140+",
     "iran_missiles_drones": "~7,200+",
     "iran_munitions_breakdown": "Ballistic: ~2,500+ | Drones: ~3,700+\nCruise: ~200+ | All phases",
-    "us_israel_strikes": "~56,700+",
+    "us_israel_strikes": "~56,800+",
     "strikes_breakdown": "IDF: 7,600+ on Iran | 1,100+ on Lebanon\nCENTCOM: ~6,500+ US targets",
     "total_war_cost": "$75–170B+",
     "cost_breakdown": "US direct: $16–20B | Israel: $5–10B\nIran damage: $30–60B | Energy: $25–80B+",
@@ -4476,6 +4476,23 @@
         "events": "Israeli airstrikes in Lebanon; maritime attacks near UAE and Saudi Arabia; US-Israel high-level discussions on Iran.",
         "events_fa": "حملات هوایی اسرائیل در لبنان؛ حملات دریایی نزدیک امارات متحده عربی و عربستان سعودی؛ مذاکرات سطح بالای آمریکا و اسرائیل درباره ایران.",
         "highlight": false
+      },
+      {
+        "day": 302,
+        "date": "31 Dec",
+        "date_fa": "۳۱ دسامبر",
+        "waves": "2",
+        "iran_dead": "10",
+        "isr_dead": "0",
+        "us_dead": "0",
+        "other": "13",
+        "other_fa": "۱۳",
+        "iran_bms": "5",
+        "iran_drones": "12",
+        "targets": "Shipping vessels in the Strait of Hormuz",
+        "events": "Iranian attacks on shipping vessels; Israeli airstrikes in Gaza and Lebanon; U.S. considering renewed strikes on Iran.",
+        "events_fa": "حملات ایران به کشتی‌ها؛ حملات هوایی اسرائیل در غزه و لبنان؛ ایالات متحده در حال بررسی حملات جدید به ایران.",
+        "highlight": true
       }
     ]
   },
@@ -6724,10 +6741,10 @@
         "id": "A",
         "title": "Attritional Stalemate → Negotiated Ceasefire",
         "title_fa": "فرسایش → آتش‌بس مذاکره‌ای",
-        "probability": 15,
+        "probability": 20,
         "color": "amber",
-        "description": "Ceasefire agreement reached within the next month.",
-        "description_fa": "توافق آتش‌بس در ماه آینده حاصل می‌شود.",
+        "description": "Ceasefire and diplomatic negotiations leading to de-escalation.",
+        "description_fa": "آتش‌بس و مذاکرات دیپلماتیک منجر به کاهش تنش.",
         "drivers": [
           "BM depletion (90%↓ vs Israel)",
           "Kharg warning shot",
@@ -6736,18 +6753,18 @@
           "Pezeshkian conditions"
         ],
         "drivers_fa": [
-          "مذاکرات سطح بالای آمریکا و اسرائیل درباره ایران",
-          "افزایش فشار بین‌المللی برای پایان دادن به درگیری‌ها"
+          "فشار بین‌المللی برای صلح",
+          "خستگی از جنگ در میان طرفین"
         ]
       },
       {
         "id": "B",
         "title": "Prolonged Multi-Front Regional War",
         "title_fa": "جنگ منطقه‌ای طولانی‌مدت چندجبهه‌ای",
-        "probability": 45,
+        "probability": 40,
         "color": "red",
-        "description": "Continued low-intensity conflict with sporadic escalations.",
-        "description_fa": "ادامه درگیری با شدت کم و تشدیدهای پراکنده.",
+        "description": "Continued low-intensity conflict with sporadic engagements.",
+        "description_fa": "ادامه درگیری با شدت کم و درگیری‌های پراکنده.",
         "drivers": [
           "Gulf-wide Iranian barrage (D15)",
           "Fujairah port fire",
@@ -6756,8 +6773,8 @@
           "Russian intel support"
         ],
         "drivers_fa": [
-          "حملات دریایی اخیر در خلیج فارس",
-          "حملات هوایی اسرائیل در لبنان"
+          "عدم تمایل به تشدید درگیری",
+          "حفظ وضعیت موجود"
         ]
       },
       {
@@ -6766,8 +6783,8 @@
         "title_fa": "شکست و فروپاشی نظام",
         "probability": 40,
         "color": "green",
-        "description": "Major escalation leading to broader regional conflict.",
-        "description_fa": "تشدید عمده منجر به درگیری گسترده منطقه‌ای.",
+        "description": "Escalation into full-scale regional conflict.",
+        "description_fa": "تشدید به درگیری تمام‌عیار منطقه‌ای.",
         "drivers": [
           "Basij strikes (regime coercion↓)",
           "Mojtaba authority failure",
@@ -6776,8 +6793,8 @@
           "3.2M displaced"
         ],
         "drivers_fa": [
-          "حملات مداوم به کشتی‌ها در تنگه هرمز",
-          "افزایش تنش‌ها بین ایران و اسرائیل"
+          "حملات مداوم به اهداف حیاتی",
+          "عدم موفقیت در مذاکرات"
         ]
       }
     ],
@@ -7292,7 +7309,8 @@
         "26 Dec",
         "27 Dec",
         "28 Dec",
-        "30 Dec"
+        "30 Dec",
+        "31 Dec"
       ],
       "us_israel_waves": [
         55,
@@ -7488,7 +7506,8 @@
         2,
         1,
         1,
-        1
+        1,
+        2
       ],
       "iran_bms": [
         200,
@@ -7683,6 +7702,7 @@
         0,
         20,
         0,
+        5,
         5
       ],
       "iran_drones": [
@@ -7878,7 +7898,8 @@
         5,
         1,
         0,
-        2
+        2,
+        12
       ]
     },
     "phase3_cumulative_casualties": {
@@ -8125,7 +8146,8 @@
         "26 Dec",
         "27 Dec",
         "28 Dec",
-        "30 Dec"
+        "30 Dec",
+        "31 Dec"
       ],
       "hengaw_total": [
         1000,
@@ -8313,6 +8335,7 @@
         null,
         4650,
         4603,
+        4600,
         4600
       ],
       "hrana_civilian": [
@@ -8492,7 +8515,8 @@
         null,
         null,
         4700,
-        0
+        0,
+        3138
       ]
     },
     "bm_degradation": {
@@ -8739,7 +8763,8 @@
         "26 Dec",
         "27 Dec",
         "28 Dec",
-        "30 Dec"
+        "30 Dec",
+        "31 Dec"
       ],
       "daily_bm": [
         200,
@@ -8934,6 +8959,7 @@
         0,
         20,
         0,
+        5,
         5
       ],
       "trendline": [
@@ -9201,7 +9227,8 @@
         "26 Dec",
         "27 Dec",
         "28 Dec",
-        "30 Dec"
+        "30 Dec",
+        "31 Dec"
       ],
       "data": [
         1.5,
@@ -9380,7 +9407,8 @@
         null,
         null,
         1500000000,
-        0
+        0,
+        null
       ]
     },
     "cost_distribution": {
@@ -9651,6 +9679,7 @@
         90.69,
         85.5,
         85.1,
+        85.5,
         85.5
       ]
     },
@@ -9866,6 +9895,7 @@
         null,
         null,
         60,
+        60,
         60
       ]
     },
@@ -9881,8 +9911,8 @@
         "ج: فروپاشی نظام"
       ],
       "data": [
-        15,
-        45,
+        20,
+        40,
         40
       ],
       "colors": [
