@@ -4828,5 +4828,20 @@
       "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
       "chart us_cost_cumulative.data: appended 1 values"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "timestamp": "2027-01-01T08:17:06.630517-05:00",
+    "status": "UPDATED",
+    "summary": "Significant developments include Israeli airstrikes resulting in Palestinian casualties, U.S. deliberations on potential renewed strikes against Iran, and Iran's declaration of readiness for war. Additionally, oil prices have risen due to these tensions.",
+    "changes": [
+      "meta.last_updated: 2026-12-31 -> 2027-01-01",
+      "meta.update_time: 12:46 EST -> 13:17 EST",
+      "meta.day_number: 302 -> 303",
+      "NEW DAY 303: Israeli airstrikes in Gaza resulting in 14 Palestinian deaths; U.S. President Tr...",
+      "scenario A prob: 20% -> 25%",
+      "scenario B prob: 40% -> 35%",
+      "chart brent_oil.data: appended 1 values"
+    ]
   }
 ]
