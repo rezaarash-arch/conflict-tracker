@@ -4843,5 +4843,30 @@
       "scenario B prob: 40% -> 35%",
       "chart brent_oil.data: appended 1 values"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "timestamp": "2027-01-02T06:49:55.593077-05:00",
+    "status": "UPDATED",
+    "summary": "Significant escalation in the conflict with renewed U.S. and Israeli strikes on Iran, resulting in substantial casualties and regional destabilization.",
+    "changes": [
+      "meta.last_updated: 2027-01-01 -> 2027-01-02",
+      "meta.update_time: 13:17 EST -> 11:49 EST",
+      "meta.day_number: 303 -> 304",
+      "NEW DAY 304: U.S. and Israel launched joint strikes on Iran; Iran retaliated with missile att...",
+      "overview.us_israel_strikes: ~56,800+ -> ~57,000+",
+      "scenario A prob: 25% -> 20%",
+      "scenario B prob: 35% -> 30%",
+      "scenario C prob: 40% -> 50%",
+      "chart brent_oil.data: appended 1 values",
+      "chart hormuz_transit.data: appended 1 values",
+      "chart bm_degradation.daily_bm: appended 1 values",
+      "chart phase3_daily_timeline.iran_drones: appended 1 values",
+      "chart phase3_daily_timeline.us_israel_waves: appended 1 values",
+      "chart phase3_cumulative_casualties.hengaw_total: appended 1 values",
+      "chart phase3_cumulative_casualties.hrana_civilian: appended 1 values",
+      "chart us_cost_cumulative.data: appended 1 values",
+      "NEW US CASUALTY: John Doe"
+    ]
   }
 ]
